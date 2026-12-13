@@ -1,0 +1,56 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.pkl
+*.cover
+*.so
+.python-version
+.venv/
+**/.venv/
+venv/
+**/venv/
+env/
+**/env/
+
+# FastAPI / Uvicorn
+*.log
+
+# Node / Next.js
+node_modules/
+**/node_modules/
+frontend/node_modules/
+.next/
+**/.next/
+frontend/.next/
+out/
+**/out/
+build/
+**/build/
+.npm/
+**/.npm/
+
+# Local data written by the chatbot (feedback, audit log).
+# Saved test results are kept.
+backend/data/*
+!backend/data/test-results/
+
+# Environment variables / secrets
+.env
+.env.*
+.env.local
+.env.*.local
+secret.env
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*~

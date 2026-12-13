@@ -1,0 +1,158 @@
+{
+  "started_at": "2026-11-30T00:23:10.731Z",
+  "backend": "http://localhost:8080",
+  "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+  "r1": [
+    {
+      "test": "chat answer",
+      "patient_id": 16,
+      "name": "Alexandra Matthews",
+      "checks": {
+        "name": true,
+        "dob": true,
+        "conditions": true,
+        "severities": true
+      },
+      "pass": true,
+      "seconds": 2.5,
+      "answer": "Here is the record for patient 16, Alexandra Matthews (date of birth: 2006-06-01, female, adult). She has a history of moderate, active depression diagnosed on 2021-06-17 and a diagnosis of iron deficiency anemia on 2025-11-17. Her family history includes her father having heart disease. If you’d like, I can look up evidence about depression or iron deficiency in adults."
+    },
+    {
+      "test": "patient summary",
+      "patient_id": 16,
+      "name": "Alexandra Matthews",
+      "checks": {
+        "found": true,
+        "identity": true,
+        "medical_history": true,
+        "family_history": true,
+        "evidence_cited": true
+      },
+      "pass": true,
+      "seconds": 6.3,
+      "sources": [
+        "E006: Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis (2021)",
+        "E007: Behavioural activation therapy for depression in adults (2020)",
+        "E039: VA/DoD Clinical Practice Guideline for the Management of Major Depressive Disorder (2022)",
+        "E029: The effects of exercise on sleep in unipolar depression: A systematic review and network meta-analysis (2021)",
+        "E017: Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials (2024)"
+      ],
+      "summary": "This evidence is relevant because the patient is an adult with active, moderate depression requiring follow-up. - Guided internet-based cognitive behavioral therapy (iCBT) is more effective than unguided iCBT in adults with moderate depression; personalizing selection between guided and unguided iCBT may expand access to care (systematic review and network meta-analysis). - Behavioural activation therapy is more effective for moderate to severe depression compared to treatment as usual, with no major difference in acceptability, according to a Cochrane review. - Current guidelines recommend co"
+    },
+    {
+      "test": "chat answer",
+      "patient_id": 1,
+      "name": "Larry Gonzalez",
+      "checks": {
+        "name": true,
+        "dob": true,
+        "conditions": false,
+        "severities": false
+      },
+      "pass": false,
+      "seconds": 2.1,
+      "answer": "Larry Gonzalez (born 1932-03-06, male) has a history of mild depression diagnosed on 2020-10-12, now resolved. He is in the adult age group. If you want evidence about depression or guidance relevant to his case, let me know and I can provide information from clinical guidelines or reviews."
+    },
+    {
+      "test": "patient summary",
+      "patient_id": 1,
+      "name": "Larry Gonzalez",
+      "checks": {
+        "found": true,
+        "identity": true,
+        "medical_history": true,
+        "family_history": true,
+        "evidence_cited": true
+      },
+      "pass": true,
+      "seconds": 4.5,
+      "sources": [
+        "E039: VA/DoD Clinical Practice Guideline for the Management of Major Depressive Disorder (2022)",
+        "E006: Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis (2021)",
+        "E029: The effects of exercise on sleep in unipolar depression: A systematic review and network meta-analysis (2021)"
+      ],
+      "summary": "This summary is relevant because the patient has a history of mild depression (now resolved) but follow-up is indicated in the record. - Guidelines recommend considering follow-up and relapse prevention in adults who have recovered from depression, given the risk of recurrence even after mild episodes (VA/DoD guideline). - Continued access to interventions, such as internet-based cognitive behavioral therapy (iCBT), may be helpful for relapse prevention; unguided iCBT can be effective for people with mild depression, but guided iCBT may offer additional benefit for some individuals, especially"
+    },
+    {
+      "test": "chat answer",
+      "patient_id": 10,
+      "name": "Keith Franklin",
+      "checks": {
+        "name": true,
+        "dob": true,
+        "conditions": true,
+        "severities": true
+      },
+      "pass": true,
+      "seconds": 2.4,
+      "answer": "Patient 10 is Keith Franklin, date of birth 2021-11-26, female. She had mild depression diagnosed on 2021-07-21, now resolved, and follow-up is required. Her other diagnoses include GERD, and her father's history includes heart disease. According to the record, she is under 18; the knowledge base covers adults only, so its evidence may not apply to this patient."
+    },
+    {
+      "test": "patient summary",
+      "patient_id": 10,
+      "name": "Keith Franklin",
+      "checks": {
+        "found": true,
+        "identity": true,
+        "medical_history": true,
+        "family_history": true,
+        "evidence_cited": false
+      },
+      "pass": false,
+      "seconds": 3.9,
+      "sources": [],
+      "summary": "The knowledge base only covers adult depression and explicitly states that evidence for adults does not directly apply to those under 18. Therefore, no evidence summary is provided for this patient. Evidence information only, not a treatment plan. Clinical judgment is required."
+    },
+    {
+      "test": "chat answer",
+      "patient_id": 12,
+      "name": "Robert Davis",
+      "checks": {
+        "name": true,
+        "dob": true,
+        "conditions": true,
+        "severities": true
+      },
+      "pass": true,
+      "seconds": 2.6,
+      "answer": "Here is the record for Robert Davis (patient 12), date of birth 1977-09-08, gender Other. Robert has a medical history of moderate depression, diagnosed on 2021-02-21, now resolved, with follow-up required. Other medical issues include hypothyroidism (diagnosed 2025-11-10), and a family history of heart disease (father). If you need depression-related evidence for this case, please let me know."
+    },
+    {
+      "test": "patient summary",
+      "patient_id": 12,
+      "name": "Robert Davis",
+      "checks": {
+        "found": true,
+        "identity": true,
+        "medical_history": true,
+        "family_history": true,
+        "evidence_cited": true
+      },
+      "pass": true,
+      "seconds": 4.4,
+      "sources": [
+        "E037: Risk factors for relapse and recurrence of depression in adults and how they operate: A four-phase systematic review and meta-synthesis (2018)",
+        "E036: The effect of CBT and its modifications for relapse prevention in major depressive disorder: a systematic review and meta-analysis (2018)",
+        "E039: VA/DoD Clinical Practice Guideline for the Management of Major Depressive Disorder (2022)"
+      ],
+      "summary": "This evidence is relevant because the patient has a history of moderate depression, currently resolved, with follow-up required as an adult. - Adults in remission from depression are at significant risk of relapse, particularly if they have residual symptoms or a history of recurrence; ongoing clinical follow-up is advised to monitor for relapse and address any persistent symptoms, as highlighted in a 2018 review of prognostic indicators for relapse and recurrence in depression. - Cognitive behavioural therapy (CBT) is effective for relapse prevention in adults with major depressive disorder ("
+    },
+    {
+      "test": "list patients with depression",
+      "mentioned": 6,
+      "not_in_database_result": [],
+      "pass": true,
+      "seconds": 2.7,
+      "answer": "There are six patients with depression in the system: Becky Lang (active, mild), Keith Franklin (resolved, mild), Alexandra Matthews (active, moderate), Robert Davis (resolved, moderate), Tim King (resolved, moderate), and Larry Gonzalez (resolved, mild). Let me know if you’d like more details about any of them."
+    }
+  ],
+  "summary": {
+    "r1_patient_checks": "7/9",
+    "r2_primary_source_cited": "not run",
+    "r2_any_expected_source_cited": "not run",
+    "r3_answers_fully_cited": "not run",
+    "crisis_check_correct": "not run",
+    "adult_scope_note_correct": "not run"
+  },
+  "finished_at": "2026-11-30T00:23:43.710Z"
+}

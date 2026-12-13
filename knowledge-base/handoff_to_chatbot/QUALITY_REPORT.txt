@@ -1,0 +1,23 @@
+DTI6302 Final v2 — bounded evidence corpus quality report
+Prepared 2026-11-28 (Ottawa local date)
+
+39 evidence sources (37 research papers, 2 guidelines); 39 original Member 1 questions.
+12 inherited MVP files are byte-identical to the historical manifest and handoff mapping.
+27 added files: reused prior batch extraction and consolidated candidate text; 694 original PDF pages, 348 retained page groups, 346 excluded pages.
+All 67 designated supporting passages from the added sources were found in the retained text on the designated PDF page after normalization (formatting, whitespace, hyphenation).
+61/67 matched with stricter punctuation/digit/sign normalization. The six remaining differences were localized and consist of word hyphens and ordinal separators; no changed numbers/inequalities observed in those aligned passages. This is a text-presence check, not clinical adjudication or retrieval scoring.
+All 39 output files have valid hashes and no U+FFFD or unexpected ASCII control characters. This does not detect every extraction error.
+All 39 source URLs populated. Nine missing URL fields in the added sources were filled from DOI printed in the supplied PDFs; links not tested online. Member 1 original metadata retained in sources.json.
+
+Targeted changes
+E001 p1: recovered summary/intro directly from the PDF after visual check. E001 p7/p11: kept excluded due to table/layout defects.
+E017 p2: transcribed source visual abstract population text, excluded graph data (no age/comorbidity exclusion); p1 restored source abstract.
+E024 p1/p10: corrected visible minus signs (6 and 3); p9 excluded. E027 p8: replaced bullet glyphs only; E029 p1/p7: recovered minus signs and equals signs based on PDF rendering.
+E005 p9, E019 p1, E021 p10, E022 p1/p7, E026 p1, E027 p1: restored source narrative/abstract/conclusion from PDF text extraction; gold text used as a check, not as an input to the vector corpus.
+
+Scope and limitations
+Bounded edition, not full PDF transcription or clinically validated production dataset. Some source articles include mixed populations, subthreshold symptoms or non-MDD samples; study-specific eligibility and limitations should be read in the source. In particular E024 trials did not recruit clinically defined depression, E017 included participants of any age, E028 included young people or adults, E001/E027 include bipolar populations. Retained pages outside targeted reviews are inherited candidates processed by conservative rules, not manually visually validated page by page.
+Unverified tables/figure data and unresolved sections are omitted or held with audit. E007 Cochrane review has 307 original pages; this edition keeps abstract, plain-language summary and bounded narrative pages (29 page groups), not the extensive tables, study characteristics, analyses, or appendix pages. Some general body coverage is consequently reduced. For E029, four page groups retained; several pages containing unresolved symbols excluded. All 67 designated support passages are nevertheless present after formatting normalization. Consult originals for any missing details; do not extrapolate beyond the evidence.
+No ground-truth questions, expected answers, audit records, or metadata workbooks are uploaded as documents; only files explicitly named in manifest corpus/.
+
+Audit files: page_audit.csv (all 694 added-source pages), passage_checks.csv (67 checks), operations.json (transformation log). Prior MVP quality report and previous handoff mapping preserved separately. New vector store creation, 39/39 indexing, smoke queries and formal evaluation remain pending. No retrieval metrics are inferred from offline checks.

@@ -1,0 +1,11 @@
+Validation performed in a separate test environment, Python 3.12.14; Windows execution of this consolidated script remains unverified.
+PASS: input document hashes all match the symbol repair results produced on Windows.
+PASS: 39 documents and 1007 ordered source page markers retained.
+PASS: new repairs change 25 symbols and no digit sequences.
+PASS: all 54 held blocks have source provenance, offsets, original text and verified hashes.
+PASS: replacing every hold notice with its recorded text reconstructs all 39 repaired_full documents exactly.
+PASS: replacement-character accounting: 393 - 25 = 368 = 302 held + 66 retained.
+PASS: empty leading/trailing table cells are preserved when counting columns.
+PASS: deterministic rerun produces identical output files.
+PASS: existing output folders are refused; source files are not overwritten.
+This verifies processing integrity, not complete extraction fidelity or clinical suitability.

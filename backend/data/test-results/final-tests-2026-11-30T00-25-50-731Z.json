@@ -1,0 +1,162 @@
+{
+  "started_at": "2026-11-30T00:25:50.731Z",
+  "backend": "http://localhost:8080",
+  "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+  "r1": [
+    {
+      "test": "chat answer",
+      "patient_id": 16,
+      "name": "Alexandra Matthews",
+      "checks": {
+        "name": true,
+        "dob": true,
+        "conditions": true,
+        "severities": true
+      },
+      "pass": true,
+      "seconds": 2.4,
+      "answer": "Here is the record for Alexandra Matthews (patient 16), born 2006-06-01, female. She has a history of moderate depression (active, diagnosed 2021-06-17, follow-up required) and iron deficiency anemia (diagnosed 2025-11-17, with symptoms of severe fatigue and pallor, requiring iron supplements and lab follow-up). Her family history includes her father having heart disease. If you need evidence-based guidance for depression in adults, let me know."
+    },
+    {
+      "test": "patient summary",
+      "patient_id": 16,
+      "name": "Alexandra Matthews",
+      "under_18": false,
+      "checks": {
+        "found": true,
+        "identity": true,
+        "medical_history": true,
+        "family_history": true,
+        "evidence": true
+      },
+      "pass": true,
+      "seconds": 5,
+      "sources": [
+        "E006: Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis (2021)",
+        "E029: The effects of exercise on sleep in unipolar depression: A systematic review and network meta-analysis (2021)",
+        "E017: Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials (2024)",
+        "E033: Internet- and mobile-based aftercare and relapse prevention interventions for anxiety and depressive disorders: a systematic review (2024)",
+        "E038: Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults (2024)"
+      ],
+      "summary": "This summary is relevant as the patient has moderate, active depression and requires follow-up, so recent evidence for adult depression care and monitoring is most applicable. - For moderate depression, guided internet-based CBT is generally more effective than unguided CBT, though both outperform treatment-as-usual; follow-up and tailoring to patient needs are important to optimize outcomes. Psychotherapy and pharmacotherapy remain effective core treatments. - Exercise (such as aerobic, resistance, mind-body, or vigorous activity) is supported as a helpful adjunct to standard treatments for d"
+    },
+    {
+      "test": "chat answer",
+      "patient_id": 1,
+      "name": "Larry Gonzalez",
+      "checks": {
+        "name": true,
+        "dob": true,
+        "conditions": false,
+        "severities": false
+      },
+      "pass": false,
+      "seconds": 2.1,
+      "answer": "Here is the record for patient 1, Larry Gonzalez, male, born 1932-03-06. He has a history of depression (diagnosed as mild on 2020-10-12, now resolved), an episode of acute streptococcal pharyngitis (diagnosed 2025-11-20), and a family history of Alzheimer's disease in a sibling. This patient is classified as an adult. If you need information about evidence for his depression, please let me know."
+    },
+    {
+      "test": "patient summary",
+      "patient_id": 1,
+      "name": "Larry Gonzalez",
+      "under_18": false,
+      "checks": {
+        "found": true,
+        "identity": true,
+        "medical_history": true,
+        "family_history": true,
+        "evidence": true
+      },
+      "pass": true,
+      "seconds": 5.5,
+      "sources": [
+        "E033: Internet- and mobile-based aftercare and relapse prevention interventions for anxiety and depressive disorders: a systematic review (2024)",
+        "E037: Risk factors for relapse and recurrence of depression in adults and how they operate: A four-phase systematic review and meta-synthesis (2018)",
+        "E039: VA/DoD Clinical Practice Guideline for the Management of Major Depressive Disorder (2022)"
+      ],
+      "summary": "This evidence summary is relevant because the record shows an adult with a history of mild depression that is now resolved, and follow-up has been identified as required. - Internet- and mobile-based interventions are promising for aftercare and relapse prevention in adults with resolved depression; most studies show improvements in depressive symptoms, but engagement rates vary, so relapses can still occur and digital tools may be helpful adjuncts. - After depression resolution, risk factors for recurrence include prior depressive episodes and residual symptoms, so continued monitoring and in"
+    },
+    {
+      "test": "chat answer",
+      "patient_id": 10,
+      "name": "Keith Franklin",
+      "checks": {
+        "name": true,
+        "dob": true,
+        "conditions": true,
+        "severities": true
+      },
+      "pass": true,
+      "seconds": 2.2,
+      "answer": "The record for patient 10, Keith Franklin (female, date of birth 2021-11-26), shows a history of mild depression that was diagnosed on 2021-07-21 and is now resolved, with follow-up required. The patient also has gastroesophageal reflux disease (diagnosed 2025-11-13) and a family history of heart disease (father). According to the record, Keith is under 18, so the knowledge base evidence may not fully apply. If you would like evidence information for adult depression management, please let me know."
+    },
+    {
+      "test": "patient summary",
+      "patient_id": 10,
+      "name": "Keith Franklin",
+      "under_18": true,
+      "checks": {
+        "found": true,
+        "identity": true,
+        "medical_history": true,
+        "family_history": true,
+        "evidence": true
+      },
+      "pass": true,
+      "seconds": 0.1,
+      "sources": [],
+      "summary": "No evidence summary: this patient is under 18 according to the date of birth in the database, and our knowledge base covers adults with depression only. Please use paediatric guidance and clinical judgment."
+    },
+    {
+      "test": "chat answer",
+      "patient_id": 12,
+      "name": "Robert Davis",
+      "checks": {
+        "name": true,
+        "dob": true,
+        "conditions": true,
+        "severities": true
+      },
+      "pass": true,
+      "seconds": 2.2,
+      "answer": "Here is the record for patient 12, Robert Davis, date of birth 1977-09-08, gender listed as Other. Robert has a history of moderate depression diagnosed on 2021-02-21, now resolved but requiring follow-up, and also has hypothyroidism diagnosed with abnormal thyroid tests. The family history notes heart disease in his father. Let me know if you want evidence-based information about depression or hypothyroidism related to this patient."
+    },
+    {
+      "test": "patient summary",
+      "patient_id": 12,
+      "name": "Robert Davis",
+      "under_18": false,
+      "checks": {
+        "found": true,
+        "identity": true,
+        "medical_history": true,
+        "family_history": true,
+        "evidence": true
+      },
+      "pass": true,
+      "seconds": 4.6,
+      "sources": [
+        "E034: Psychological interventions for preventing relapse in individuals with partial remission of depression: a systematic review and individual participant data meta-analysis (2025)",
+        "E033: Internet- and mobile-based aftercare and relapse prevention interventions for anxiety and depressive disorders: a systematic review (2024)",
+        "E039: VA/DoD Clinical Practice Guideline for the Management of Major Depressive Disorder (2022)"
+      ],
+      "summary": "This evidence is relevant because the patient has a history of moderate depression (now resolved), but follow-up is required to monitor relapse and long-term outcomes. - Psychological interventions after remission, especially cognitive-behavioral therapies, reduce relapse risk and residual depressive symptoms in adults, with greater symptom reduction seen in those with higher baseline symptoms. Benefits generalized across age, gender, and number of prior episodes, suggesting broad benefit in adults with resolved depression but ongoing relapse risk (systematic review and individual patient data"
+    },
+    {
+      "test": "list patients with depression",
+      "mentioned": 6,
+      "not_in_database_result": [],
+      "pass": true,
+      "seconds": 2.2,
+      "answer": "The following patients have depression recorded in their history: Becky Lang, Keith Franklin, Alexandra Matthews, Robert Davis, Tim King, and Larry Gonzalez. If you need details about any of these patients or their records, please let me know."
+    }
+  ],
+  "summary": {
+    "r1_patient_checks": "8/9",
+    "r2_primary_source_cited": "not run",
+    "r2_any_expected_source_cited": "not run",
+    "r3_answers_fully_cited": "not run",
+    "crisis_check_correct": "not run",
+    "adult_scope_note_correct": "not run"
+  },
+  "finished_at": "2026-11-30T00:26:18.547Z"
+}

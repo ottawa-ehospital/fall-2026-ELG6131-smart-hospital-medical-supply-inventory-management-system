@@ -1,0 +1,314 @@
+[
+ {
+  "id": "Q01",
+  "category": "General Treatment",
+  "question": "For an adult with major or treatment-resistant depression, what short-term antidepressant effects have been reported with inhaled nitrous oxide, and what limits conclusions about sustained benefit and safety?",
+  "primary": "E001",
+  "additional": [],
+  "expected_answer": "This review found short-term symptom reductions after a single 50% nitrous oxide session at 2 and 24 hours, but not a statistically significant benefit at one week. Reported adverse events were generally mild and transient, and 25% was generally better tolerated. The evidence is predominantly small, early-phase studies in MDD/TRD; sustained efficacy, optimal dosing and long-term safety remain uncertain. These findings do not establish a routine maintenance treatment."
+ },
+ {
+  "id": "Q02",
+  "category": "General Treatment",
+  "question": "For an adult with treatment-resistant depression, which emerging pharmacological and neuromodulatory approaches does this review identify as promising, and why are precision-medicine approaches not yet established treatment-selection tools?",
+  "primary": "E002",
+  "additional": [],
+  "expected_answer": "The review describes ketamine/esketamine, psychedelics and neuromodulation such as rTMS and magnetic seizure therapy as promising, with different levels of support. It does not establish their equivalence or a universal treatment ranking. Psychedelic and pharmacogenetic-guided approaches have limited evidence; biomarkers and precision-medicine treatment-selection models require validation in larger trials. Heterogeneous definitions and short follow-up constrain clinical generalization."
+ },
+ {
+  "id": "Q03",
+  "category": "General Treatment",
+  "question": "For an adult with treatment-resistant major depression, which augmentation agents showed evidence for response or remission versus placebo, and which had higher all-cause discontinuation in this network meta-analysis?",
+  "primary": "E003",
+  "additional": [],
+  "expected_answer": "Response advantages versus placebo were reported for liothyronine, nortriptyline, aripiprazole, brexpiprazole, quetiapine, lithium, modafinil, olanzapine/fluoxetine, cariprazine and lisdexamfetamine. Remission advantages were reported for T4, aripiprazole, brexpiprazole, risperidone, quetiapine and olanzapine/fluoxetine. Ziprasidone, mirtazapine and cariprazine had higher all-cause discontinuation. These endpoints must not be conflated with individual adverse-event safety or a head-to-head ranking. TRD could mean failure of only one antidepressant; short trials, heterogeneous definitions and sparse comparisons limit generalization."
+ },
+ {
+  "id": "Q04",
+  "category": "General Treatment",
+  "question": "When personalizing treatment for adult unipolar depression, are individual baseline predictors or multivariable prediction models sufficiently validated to guide treatment selection?",
+  "primary": "E004",
+  "additional": [],
+  "expected_answer": "No individual predictor consistently predicted response across reviews, and individual effects were generally small. Multivariable prediction models generally lacked external validation. Thus, the meta-review does not establish a clinically validated rule for assigning an adult patient to a particular treatment; larger external validation and clinical-utility studies are needed."
+ },
+ {
+  "id": "Q05",
+  "category": "General Treatment",
+  "question": "For an adult being considered for deep brain stimulation for treatment-resistant depression, are pre-operative predictors reliable enough to select or exclude patients?",
+  "primary": "E005",
+  "additional": [],
+  "expected_answer": "The review found no pre-operative predictor sufficiently reliable for clinical use. Quantitative data did not support selecting or excluding patients solely on the expert-opinion characteristics reviewed. Signals involving chronicity, prior treatment response or imaging are exploratory and require replication and prospective validation. This conclusion concerns predictor-based selection, not the overall indications or safety of DBS."
+ },
+ {
+  "id": "Q06",
+  "category": "Psychotherapy (CBT)",
+  "question": "For an adult considering internet-based CBT for depression, how does guided treatment compare with unguided treatment, and how does baseline symptom severity affect the comparison?",
+  "primary": "E006",
+  "additional": [],
+  "expected_answer": "In this individual-patient-data network meta-analysis, guided iCBT produced a modestly lower post-treatment PHQ-9 score than unguided iCBT (MD −0.8, 95% CI −1.4 to −0.2). No difference was demonstrated at 6 or 12 months. Baseline severity was the main effect modifier: differences were small at PHQ-9 5–9, whereas guidance showed greater benefit above 9. This is not proof that guidance never helps an individual with mild symptoms."
+ },
+ {
+  "id": "Q07",
+  "category": "Psychotherapy (CBT)",
+  "question": "For an adult with depression, how does behavioural activation compare with CBT and treatment as usual for short-term treatment efficacy, and how certain are these findings?",
+  "primary": "E007",
+  "additional": [],
+  "expected_answer": "Behavioural activation showed greater short-term efficacy than treatment as usual (RR 1.40, 95% CI 1.10–1.78), but the advantage disappeared under specified sensitivity analyses. There was no demonstrated short-term efficacy difference versus CBT (RR 0.99, 95% CI 0.92–1.07). Both comparisons were rated moderate certainty. These results do not prove equivalence, superiority over every therapy, or established long-term benefit."
+ },
+ {
+  "id": "Q08",
+  "category": "Medication Treatment",
+  "question": "When selecting an antidepressant for acute adult major depression, what does the 21-drug network meta-analysis show about response and all-cause dropout versus placebo and across active drugs?",
+  "primary": "E008",
+  "additional": [],
+  "expected_answer": "All 21 drugs showed higher acute response than placebo. Only agomelatine and fluoxetine showed fewer all-cause dropouts than placebo; clomipramine showed more. Relative efficacy and dropout profiles varied across active drugs, especially in head-to-head studies, while including placebo-controlled trials reduced the apparent differences. All-cause dropout measures acceptability rather than every safety outcome, and the evidence does not identify one universally best drug. Certainty ranged from moderate to very low, and the findings concern acute, selected adult MDD populations."
+ },
+ {
+  "id": "Q09",
+  "category": "Medication Treatment",
+  "question": "When prescribing an SSRI, venlafaxine, or mirtazapine for major depression, what does the evidence suggest about dose–response and tolerability?",
+  "primary": "E009",
+  "additional": [],
+  "expected_answer": "In acute fixed-dose adult trials, SSRI efficacy increased to roughly 20–40 mg fluoxetine equivalents, then flattened or declined, while adverse-effect dropouts increased. Venlafaxine efficacy increased most clearly to about 75–150 mg/day and more modestly thereafter; mirtazapine efficacy rose to about 30 mg/day then declined. The lower licensed range generally balanced efficacy and dropout-based tolerability/acceptability. These pooled curves are not individual dosing instructions, and do not establish long-term or rare-event safety."
+ },
+ {
+  "id": "Q10",
+  "category": "Medication Treatment",
+  "question": "For an adult with major depressive disorder, does this review demonstrate an early or follow-up response advantage for escitalopram over other antidepressants?",
+  "primary": "E010",
+  "additional": [],
+  "expected_answer": "No significant early-response or follow-up-response advantage over other antidepressants was demonstrated. The early comparison (1–4 weeks) was nonsignificant versus both other SSRIs and newer agents. This is absence of demonstrated superiority, not proof of equivalence or ineffectiveness. Findings at these time points must not be replaced with acute-phase superiority claims, and they do not establish long-term relapse prevention."
+ },
+ {
+  "id": "Q11",
+  "category": "Medication Treatment",
+  "question": "When considering venlafaxine for an adult with major depression, what short-term adverse-event signals were identified versus placebo, and what remains uncertain about suicidality and long-term harms?",
+  "primary": "E011",
+  "additional": [],
+  "expected_answer": "The review found increased non-serious events including nausea, dry mouth, dizziness, sweating, somnolence, constipation, nervousness, insomnia, asthenia, tremor and decreased appetite. It also reported a serious-adverse-event signal (RR 2.66, 95% CI 1.67–4.25), driven mainly by sexual dysfunction and anorexia as classified in this review. Evidence was very low certainty and high risk of bias, with follow-up at most 12 weeks. Suicides/suicide attempts could not be assessed adequately; neither suicide safety nor long-term safety was established."
+ },
+ {
+  "id": "Q12",
+  "category": "Medication Treatment",
+  "question": "For an adult receiving acute antidepressant treatment for major depression, does increasing to the highest licensed dose consistently improve efficacy according to this dose–response network meta-analysis?",
+  "primary": "E012",
+  "additional": [],
+  "expected_answer": "No consistent efficacy advantage from escalating to the upper licensed dose was established. Most drugs reached maximum efficacy at lower or middle doses. Higher-dose signals for amitriptyline, clomipramine and reboxetine were based on sparse higher-dose groups with wide intervals. The review examined acute efficacy, not tolerability or acceptability, so it cannot establish the safest dose or an individual patient's optimal dose."
+ },
+ {
+  "id": "Q13",
+  "category": "Medication Treatment",
+  "question": "In primary care adults with depression, what placebo-controlled evidence supports SSRIs and tricyclic antidepressants, and what limitations constrain treatment selection?",
+  "primary": "E013",
+  "additional": [],
+  "expected_answer": "The review found higher short-term response than placebo for TCAs (RR 1.23, 95% CI 1.01–1.48) and SSRIs (RR 1.33, 95% CI 1.20–1.48). Most trials lasted eight weeks or less and were industry funded, and possible publication bias limits certainty. Evidence gaps for newer agents in this primary-care dataset do not establish their ineffectiveness. These class results do not establish that one specific drug should be preferred or that benefits persist long term."
+ },
+ {
+  "id": "Q14",
+  "category": "Medication Treatment",
+  "question": "For an adult with acute depression, which antidepressant combinations showed improved outcomes versus monotherapy, and did dropout outcomes indicate worse tolerability?",
+  "primary": "E014",
+  "additional": [],
+  "expected_answer": "Across 39 RCTs, combination therapy had a small overall efficacy advantage over monotherapy (SMD 0.31). Reuptake-inhibitor plus presynaptic α2-autoreceptor antagonist combinations showed the clearest advantage, whereas bupropion combinations did not show a significant overall advantage. All-cause and adverse-event dropouts did not differ significantly, which does not prove equal safety or exclude uncommon harms. Trials were heterogeneous with possible publication bias; benefits in nonresponders were smaller and findings are not a universal first-line recommendation."
+ },
+ {
+  "id": "Q15",
+  "category": "Exercise Intervention",
+  "question": "When considering exercise for an adult aged 18–65 with depression, which protocol features were associated with greater symptom improvement in this review, and can they define an established optimal prescription?",
+  "primary": "E015",
+  "additional": [],
+  "expected_answer": "The review reported larger improvements with moderate-intensity protocols above 150 minutes/week, group delivery and aerobic exercise in adults aged 18–65. These are review-level patterns, not a validated threshold or proof of superiority from uniform head-to-head trials. Incomplete exercise-dose reporting, heterogeneous protocols and methodological limitations prevent defining one established optimal prescription."
+ },
+ {
+  "id": "Q16",
+  "category": "Exercise Intervention",
+  "question": "For an adult with non-severe depression, how does exercise compare with antidepressants or their combination?",
+  "primary": "E016",
+  "additional": [],
+  "expected_answer": "In 21 RCTs of adults with non-severe depression, exercise, antidepressants and their combination each improved symptoms relative to controls, with no statistically demonstrated difference among the three approaches. Combination treatment did not show added benefit over either alone. Exercise had higher overall dropout than antidepressants (RR 1.31). This does not prove equal efficacy or equal adverse-event safety; relatively few trials per comparison limit confidence, and the findings should not be generalized to severe depression."
+ },
+ {
+  "id": "Q17",
+  "category": "Exercise Intervention",
+  "question": "For a clinician considering exercise for an adult with depression, which modalities reduced symptoms versus active controls in this network meta-analysis, and what limits confidence and adult-specific applicability?",
+  "primary": "E017",
+  "additional": [],
+  "expected_answer": "Walking/jogging, yoga, strength training, mixed aerobic exercise and tai chi/qigong showed symptom reductions versus active controls. Confidence was low for walking/jogging and very low for other modalities; only one study met low-risk-of-bias criteria. The review accepted any age, so these pooled results are not an adult-only estimate. They support discussing possible exercise options, not a high-certainty individualized ranking or established superiority for every adult patient."
+ },
+ {
+  "id": "Q18",
+  "category": "Exercise Intervention",
+  "question": "For an adult with diagnosed depression or elevated depressive symptoms, how effective was exercise versus non-active controls, and did the effect remain when analysis was restricted to low-risk-of-bias trials?",
+  "primary": "E018",
+  "additional": [],
+  "expected_answer": "Exercise reduced depressive symptoms versus non-active controls, with a large pooled effect (SMD about −0.95). Restricting to low-risk-of-bias trials retained a moderate effect (about −0.67). Small samples, substantial heterogeneity and predominantly short interventions limit precision and durability conclusions. This comparison does not itself establish superiority or non-inferiority to active medication or psychotherapy, and diagnosed MDD and screening-defined elevated symptoms were both included."
+ },
+ {
+  "id": "Q19",
+  "category": "Exercise Intervention",
+  "question": "For an adult with major depression, how did risk of bias affect the estimated antidepressant benefit of exercise, and what can this review establish about harms and sustained benefit?",
+  "primary": "E019",
+  "additional": [],
+  "expected_answer": "The full analysis suggested benefit (SMD −0.66), but the estimate was small and not statistically significant in the four less-biased trials (SMD −0.11, 95% CI −0.41 to 0.18). Confidence was low/very low. Sustained improvements after the intervention and quality-of-life benefit were not demonstrated; harms data were too sparse for firm conclusions. The source therefore supports uncertainty, not either proven lack of benefit or established safety."
+ },
+ {
+  "id": "Q20",
+  "category": "Exercise Intervention",
+  "question": "For adults diagnosed with major depressive disorder, how effective is physical exercise for depressive symptoms?",
+  "primary": "E020",
+  "additional": [],
+  "expected_answer": "This review found a small estimated reduction in depressive symptoms with supervised exercise, mainly aerobic training, but the pooled difference from the varied controls was not statistically significant. Evidence was low to very low certainty, with heterogeneity and imprecision. Neither definitive superiority nor equivalence to medication/other controls is established. The abstract prints an internally inconsistent positive SMD alongside a negative-centered confidence interval; the expected answer therefore relies on the consistent qualitative body finding rather than that abstract number."
+ },
+ {
+  "id": "Q21",
+  "category": "Exercise Intervention",
+  "question": "When choosing aerobic, resistance, or mixed exercise for an adult with depression, does this review establish that one mode is superior for reducing depressive symptoms?",
+  "primary": "E021",
+  "additional": [],
+  "expected_answer": "Aerobic, resistance and mixed exercise each showed benefit for depressive symptoms, but no significant between-mode subgroup difference was demonstrated. The review therefore does not establish one superior modality. This is a subgroup comparison rather than proof of head-to-head equivalence; diverse prescriptions and incomplete reporting limit clinical precision. The review included adults diagnosed with depression and/or anxiety, so anxiety-only findings should not be substituted for depression outcomes."
+ },
+ {
+  "id": "Q22",
+  "category": "Sleep Intervention",
+  "question": "For an adult with major depression and insomnia, what short-term benefits and safety limitations apply when adding a Z-drug to an antidepressant, and can these results be generalized to other hypnotic classes?",
+  "primary": "E022",
+  "additional": [],
+  "expected_answer": "Adding a Z-drug improved depressive remission and depression/insomnia symptom scores over antidepressant monotherapy within 12 weeks. Dizziness was increased; other measured safety outcomes did not show a difference, but dependence, cognitive dysfunction, falls and long-term benefit/harm were not adequately evaluated. Evidence was mainly from moderate-to-severe MDD. These results cannot establish long-term safety or superiority of all hypnotic classes: melatonin-receptor evidence was sparse and no orexin-receptor-antagonist trial was included."
+ },
+ {
+  "id": "Q23",
+  "category": "Sleep Intervention",
+  "question": "For an adult with depression and sleep disturbance, what mechanistic rationale for light therapy does this review describe, and what limits using it to quantify clinical treatment benefit?",
+  "primary": "E023",
+  "additional": [],
+  "expected_answer": "The review proposes light-responsive pathways involving the lateral habenula (LHb), suprachiasmatic nucleus (SCN), circadian/emotional circuits and hormonal regulation, including melatonin and stress-related pathways. This is mechanistic synthesis, not a pooled adult-depression treatment-effect estimate or a dosing guideline. Heterogeneous evidence and unavailable full texts for some included articles prevented meta-analysis. It cannot by itself quantify the likely clinical benefit for an adult with diagnosed depression and insomnia."
+ },
+ {
+  "id": "Q24",
+  "category": "Sleep Intervention",
+  "question": "For an adult with clinically diagnosed depression and insomnia, how applicable is the evidence that standalone sleep restriction therapy reduces depressive symptoms?",
+  "primary": "E024",
+  "additional": [],
+  "expected_answer": "Standalone sleep restriction therapy improved depressive symptom scores in adult insomnia samples, with medium post-treatment and small follow-up effects. However, no trial specifically recruited clinically diagnosed depression or used depression as its primary outcome; most samples had no-to-mild depression and five of seven RCTs were high risk of bias. This is indirect evidence for a patient with diagnosed depression plus insomnia and does not establish depression-specific treatment efficacy or safety."
+ },
+ {
+  "id": "Q25",
+  "category": "Sleep Intervention",
+  "question": "For an adult with major depression and comorbid insomnia, does CBT-I improve depression response and insomnia remission compared with controls, and what does the evidence show about dropout?",
+  "primary": "E025",
+  "additional": [],
+  "expected_answer": "Across 19 RCTs, CBT-I improved depression response (OR 2.28, 95% CI 1.67–3.12) and insomnia remission (OR 3.57, 95% CI 2.48–5.14), both moderate-certainty findings. Depression improvement extended beyond sleep items. Dropout may be higher, but the low-certainty estimate was imprecise and included no difference (OR 1.69, 95% CI 0.98–2.89). Findings do not establish head-to-head superiority over depression-specific psychotherapy or durable benefit beyond the studied periods."
+ },
+ {
+  "id": "Q26",
+  "category": "Sleep Intervention",
+  "question": "For an adult with depression and insomnia, what objective sleep changes and adverse effects were reported with agomelatine, mirtazapine and trazodone, and what limits comparative conclusions?",
+  "primary": "E026",
+  "additional": [],
+  "expected_answer": "Mirtazapine was associated with longer total sleep time, more slow-wave sleep, better sleep efficiency and less wake time after sleep onset; trazodone improved total sleep time and efficiency. Agomelatine's objective polysomnographic effects were less conclusive. Reported concerns included weight gain/sedation with mirtazapine and dizziness, sedation, headache, nausea and somnolence with trazodone. The synthesis mixed 16 RCTs with 14 nonrandomized studies and heterogeneous methods, so these findings do not establish a head-to-head ranking or comprehensive safety advantage for agomelatine."
+ },
+ {
+  "id": "Q27",
+  "category": "Sleep Intervention",
+  "question": "For an adult with a major depressive episode, does adding sleep deprivation to an otherwise comparable treatment package improve depressive outcomes, and is its safety established?",
+  "primary": "E027",
+  "additional": [],
+  "expected_answer": "Adding sleep deprivation did not demonstrate better depressive outcomes or all-cause discontinuation than the same treatment package without it. Adverse-event data were unavailable for the review's synthesis, so safety is not established. Small, heterogeneous, biased trials included unipolar and bipolar episodes and some non-adult data; they do not justify a routine adult-depression recommendation, a suicide-prevention claim or extrapolation from uncontrolled rapid-response reports."
+ },
+ {
+  "id": "Q28",
+  "category": "Sleep Intervention",
+  "question": "Before recommending an insomnia-related mobile app for an adult with depression, what clinical-evidence and safety limitations does this review identify?",
+  "primary": "E028",
+  "additional": [],
+  "expected_answer": "The review describes promising screening, support and CBT-related apps, but reports limited robust effectiveness/acceptability evidence and unclear long-term outcomes. Weak clinical design/usage guidance, privacy protection and harm monitoring, and possible lack of crisis safeguards limit clinical use. The heterogeneous youth/adult evidence is not proof that a particular app treats comorbid adult depression and insomnia, and it does not establish that apps can replace established care."
+ },
+ {
+  "id": "Q29",
+  "category": "Sleep Intervention",
+  "question": "For an adult with unipolar depression and poor sleep, which exercise approaches improved sleep versus treatment as usual, and how certain is the evidence?",
+  "primary": "E029",
+  "additional": [],
+  "expected_answer": "Mind-body exercise added to treatment as usual and vigorous strength exercise improved sleep outcomes relative to treatment as usual in this network meta-analysis. Confidence was moderate to very low because of within-study bias and small samples; follow-up sleep outcomes and important secondary outcomes were insufficient. These are sleep findings, not proof of long-term relapse prevention or a validated ranking against CBT-I or hypnotics."
+ },
+ {
+  "id": "Q30",
+  "category": "Relapse Prevention",
+  "question": "For an adult in remission from major depression on antidepressants, what is the relapse risk after discontinuation versus continuation?",
+  "primary": "E030",
+  "additional": [],
+  "expected_answer": "In this remission/response-enriched review, continuing the same antidepressant reduced pooled relapse compared with switching to placebo: 20.9% versus 39.7% (OR 0.38, 95% CI 0.33–0.43), an approximately 19-percentage-point absolute difference. These are study-level pooled rates, not an individual adult's forecast; the review also included adolescent and older-age studies. Enrichment, varying relapse definitions and inability to evaluate early withdrawal limit interpretation. The evidence does not define an individual taper schedule or fully separate withdrawal from relapse."
+ },
+ {
+  "id": "Q31",
+  "category": "Relapse Prevention",
+  "question": "In adult primary-care depression relapse prevention, do pooled pharmacological, non-pharmacological and combination-treatment estimates demonstrate statistically significant benefit, and how do CBT and MBCT subgroup findings differ?",
+  "primary": "E031",
+  "additional": [],
+  "expected_answer": "The pharmacological (OR 0.72, CI 0.44–1.19), non-pharmacological (0.80, 0.62–1.02) and combination (0.49, 0.22–1.10) pooled estimates favored treatment numerically, but all intervals included 1. They do not establish significant benefit or combination superiority. CBT (0.55, 0.30–0.99) and MBCT (0.65, 0.45–0.94) subgroups favored those interventions versus their pooled controls. High heterogeneity, mixed study designs and varied comparators prevent a causal head-to-head ranking. OR reductions must not be described as equal percentage reductions in absolute relapse risk."
+ },
+ {
+  "id": "Q32",
+  "category": "Relapse Prevention",
+  "question": "For an adult who responds or remits after acute ECT for depression, does continuation ECT plus medication reduce six-month relapse versus medication alone, and what does dropout evidence show?",
+  "primary": "E032",
+  "additional": [],
+  "expected_answer": "Four small RCTs found lower six-month relapse with continuation ECT plus pharmacotherapy than pharmacotherapy alone (RR 0.57, 95% CI 0.37–0.88; NNT 7). All-cause dropout did not differ significantly, but its interval was wide (RR 1.12, 0.48–2.62) and does not establish equal safety. Trials lacked participant blinding, included unipolar or bipolar depression, and enrolled responders/remitters to acute ECT; the findings should not be generalized to all depressed patients or longer maintenance periods."
+ },
+ {
+  "id": "Q33",
+  "category": "Relapse Prevention",
+  "question": "For an adult recovering from depression, do internet- or mobile-based aftercare interventions consistently prevent relapse or recurrence, and what limits clinical confidence?",
+  "primary": "E033",
+  "additional": [],
+  "expected_answer": "No consistent relapse-prevention effect was established: only five studies assessed relapse/recurrence and results were mixed. Symptom improvement should not be substituted for prevention of a new episode. Variable adherence, heterogeneous interventions/comparators, allocation/blinding concerns and differing follow-up limit confidence. Frequent exclusion of severe depression, suicidality or comorbidity further limits clinical applicability; digital aftercare cannot be assumed effective for every recovering patient."
+ },
+ {
+  "id": "Q34",
+  "category": "Relapse Prevention",
+  "question": "For an adult in partial remission from depression, do preventive psychological interventions reduce relapse over 12 months, and does this individual-participant-data analysis identify a superior treatment type or relapse-benefit subgroup?",
+  "primary": "E034",
+  "additional": [],
+  "expected_answer": "Among 705 partial remitters from 16 RCTs, psychological interventions reduced the hazard of relapse over 12 months versus nonpsychological control conditions (HR 0.60, 95% CI 0.43–0.84). No differential relapse-prevention benefit across the tested patient characteristics or treatment types was detected. That does not prove all therapies equivalent. The partial-remission subgroup was selected from broader remission trials; selection/availability bias and variable usual care limit certainty. Prognostic relapse factors must not be confused with treatment-effect modifiers."
+ },
+ {
+  "id": "Q35",
+  "category": "Relapse Prevention",
+  "question": "For an adult in remission from depression, at which follow-up times did this network meta-analysis find CBT superior to treatment as usual for relapse prevention, and why is this not a universal psychotherapy ranking?",
+  "primary": "E035",
+  "additional": [],
+  "expected_answer": "The review reported CBT superiority over treatment as usual at 3, 9, 12 and 15 months. Its comparative findings depended on the specific time point and comparator, so a benefit at one interval cannot be assumed continuous or extended to all other therapies or maintenance medication. Larger comparative trials with long follow-up are needed; the network does not establish a universally best psychotherapy for every remitted patient."
+ },
+ {
+  "id": "Q36",
+  "category": "Relapse Prevention",
+  "question": "For an adult with remitted major depression, what relapse-prevention evidence supports CBT and MBCT, and how does the MBCT result depend on prior depressive episodes?",
+  "primary": "E036",
+  "additional": [],
+  "expected_answer": "CBT reduced relapse hazard versus control in the first 12 months (HR 0.50, 95% CI 0.35–0.72). MBCT benefit versus control was demonstrated in the subgroup with at least three prior episodes (HR 0.46, 95% CI 0.31–0.70). This does not prove that patients with fewer episodes cannot benefit or establish individual treatment selection. Sparse comparisons and limited long-term data constrain conclusions, especially MBCT versus maintenance medication; findings apply to full/partial remission rather than acute depression."
+ },
+ {
+  "id": "Q37",
+  "category": "Relapse Prevention",
+  "question": "When planning follow-up after remission from adult depression, which factors have the strongest prognostic evidence for relapse or recurrence, and are these validated causal or treatment-selection rules?",
+  "primary": "E037",
+  "additional": [],
+  "expected_answer": "Childhood maltreatment, residual depressive symptoms after treatment and previous recurrence had the strongest prognostic support. Comorbid anxiety, rumination, neuroticism and earlier onset also had support but were less strongly established. These associations help identify follow-up concerns; they are not proof of causality, a calibrated individual risk calculator or validated rules assigning a particular treatment. Evidence for prescriptive treatment-effect modification was limited, and some underlying reviews were low/very low quality."
+ },
+ {
+  "id": "Q38",
+  "category": "Clinical Guidelines",
+  "question": "According to CANMAT 2023, how should a clinician choose initial psychotherapy or pharmacotherapy for adults with mild versus moderate major depressive episodes and low to moderate safety risk?",
+  "primary": "E038",
+  "additional": [],
+  "expected_answer": "For mild episodes with low safety risk, CANMAT prefers a first-line evidence-based psychotherapy when readily accessible, given similar efficacy and a favorable benefit-risk balance. For moderate episodes with low–moderate safety risk, structured psychotherapy or an antidepressant are initial options; context, availability and patient preference inform selection. These are guideline recommendations for these severity/risk groups, not a rule for severe, psychotic or life-threatening depression."
+ },
+ {
+  "id": "Q39",
+  "category": "Clinical Guidelines",
+  "question": "According to the VA/DoD 2022 guideline, what continuation treatment is recommended after antidepressant-induced remission, and which psychotherapies may be offered to adults at high risk of relapse?",
+  "primary": "E039",
+  "additional": [],
+  "expected_answer": "Recommendation 21 strongly recommends continuing the effective antidepressant at its therapeutic dose for at least six months after remission. Longer treatment may be appropriate for recurrent/high-risk illness; six months is a minimum, not an automatic stopping date. Recommendation 22 weakly suggests CBT, interpersonal therapy or MBCT during continuation for high-risk patients, such as those with at least two prior episodes or unstable remission. The guideline does not prefer one of those three psychotherapies. Decisions remain individualized."
+ }
+]

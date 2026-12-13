@@ -1,0 +1,691 @@
+{
+  "checked_at": "2026-11-29T02:20:51.462911+00:00",
+  "vector_store": {
+    "id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+    "created_at": 1795918827,
+    "file_counts": {
+      "cancelled": 0,
+      "completed": 39,
+      "failed": 0,
+      "in_progress": 0,
+      "total": 39
+    },
+    "last_active_at": 1795918827,
+    "metadata": {
+      "run_id": "ab79186595a9430b80997078c530b4cf",
+      "corpus_version": "DTI6302-Final-v2"
+    },
+    "name": "DTI6302 Adult Depression Final v2 - 800-160",
+    "object": "vector_store",
+    "status": "completed",
+    "usage_bytes": 3100772,
+    "expires_after": null,
+    "expires_at": null,
+    "description": null
+  },
+  "files": [
+    {
+      "id": "file-2D6QUrKXEfRrj1L7Xe2J9S",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 46727,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-4R9xaC5DcgSwDvdsxDhLYj",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 72105,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-4Z7eVfV1cXPLHY96eUCsMP",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 41284,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-6KJjVBmsNw5RLN6xhcoTZ5",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 51714,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-7EjMESCZgzZiMgw5Uzzv98",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 90610,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-7WQMLyrSLsReFiw3kmsKLX",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 44731,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-7Z4pZXk6sfQyAcvsikjeek",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 62529,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-82GNr1m3iY6BkgNVL7yA97",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 95659,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-8sqRo3eXRuY4b6Pz7mWo8p",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 58955,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-8tVYBWbSbARGyaGmqg3bnR",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 182119,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-9FnzkjJHnTjJrMs3bHQtKM",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 37560,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-ArjPD8trG2ZuEFgfwHC2Ek",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 59439,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-BtpCtNMsTnKhxhTwkKcH6o",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 52048,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-EN9KeFr6rTokaDT8tH764e",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 88163,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-Gm6767kJXJijAN93ayuNe2",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 53633,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-HAoxP8BECyiJh2tvuLyLq4",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 64112,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-Jv2WY6FgRxTn9HDUgpq2Bg",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 31734,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-KNT64etUPSZSrD3WdBLFH2",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 84504,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-KXh2DkCsntdM8DAQXzuyPB",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 92318,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-LnPo2g3V21rwzasqygrxEF",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 282546,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-MaNCxevGCbvB7N32VSzZty",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 62188,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-N9junQNC3j9nKfSmhqg6tC",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 68825,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-NSHdRZWAGcgqpwEDMHupsz",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 44315,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-PzkukJ5qmZHVWqu5HWmJNh",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 68521,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-RJQ2R2vXhn7kagky6cX2VY",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 47739,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-Rf6fhyFypDGGFvrD7PzM8t",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 36917,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-SfdUEGvmT1DMbRVuiXAPbZ",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 85194,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-SodNhD2Pu3oYvDxAtovuDU",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 49907,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-Stq5CdYovfho4aKNwYVMzc",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 19244,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-TQJWXDJp1zL8TYNSBSQiVf",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 102917,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-TawVmMmYj7WkkEMM7mrRXM",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 76842,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-V4we9Pww5ySA1Np7hFVLcp",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 227676,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-WfBrDLXugdYsjn15bTNVNA",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 253533,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-XH7jvHF5fMWWqsnEBvLxyV",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 45542,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-XpDFJhNhQLjT4R2jUrcnkD",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 70829,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-XsRKU4tDziKfRt4J8L9i35",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 56903,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-Y64W1svq27RHQ9t8ZxvdV5",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 73570,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-YAsKo6WzWsry5oqnCJ9i9d",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 62784,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    },
+    {
+      "id": "file-YaRcgJJDzTTXMrkYzy89G3",
+      "created_at": 1795918828,
+      "last_error": null,
+      "object": "vector_store.file",
+      "status": "completed",
+      "usage_bytes": 54836,
+      "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+      "attributes": {},
+      "chunking_strategy": {
+        "static": {
+          "chunk_overlap_tokens": 160,
+          "max_chunk_size_tokens": 800
+        },
+        "type": "static"
+      }
+    }
+  ]
+}

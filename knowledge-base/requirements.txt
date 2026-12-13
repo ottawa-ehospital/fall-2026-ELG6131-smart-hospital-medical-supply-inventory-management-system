@@ -1,0 +1,5 @@
+# Dependency families required by the recovered scripts.
+# Python 3.13 recommended. See README for historical version records.
+PyMuPDF
+openai
+python-dotenv

@@ -1,0 +1,6 @@
+Validated in a separate test environment (Python 3.12.14). Windows execution remains to be verified.
+39 documents, 1007 page markers preserved; 31 replacement characters repaired, 424 -> 393.
+Only E022 PDF page 6 changes; all other pages unchanged; 38 other files byte-identical.
+All digit sequences preserved. E022 page 8 positive 12.9 untouched.
+Tampered input stops before output; rerun produces separate timestamped output; result ZIP CRC passes.
+Partial technical repair only, not indexing approval.

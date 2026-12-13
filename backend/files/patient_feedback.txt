@@ -1,0 +1,91 @@
+PATIENT FEEDBACK DATA
+
+Patient ID: P001
+Patient Name: Sarah Thompson
+Visit Date: 2024-01-15
+Provider: Dr. Smith
+Service Type: General Assessment
+Rating: 5/5
+Feedback: Excellent care and very thorough examination. Doctor explained everything clearly.
+Would Recommend: Yes
+
+Patient ID: P002
+Patient Name: Michael Chen
+Visit Date: 2024-01-16
+Provider: Dr. Johnson
+Service Type: Blood Test
+Rating: 4/5
+Feedback: Quick service but waiting room was crowded. Results came back promptly.
+Would Recommend: Yes
+
+Patient ID: P003
+Patient Name: Emily Rodriguez
+Visit Date: 2024-01-17
+Provider: Dr. Williams
+Service Type: X-Ray
+Rating: 3/5
+Feedback: Equipment seemed outdated and technician was not very friendly.
+Would Recommend: Maybe
+
+Patient ID: P004
+Patient Name: James Wilson
+Visit Date: 2024-01-18
+Provider: Dr. Brown
+Service Type: Emergency Assessment
+Rating: 5/5
+Feedback: Outstanding emergency care. Staff was professional and compassionate during crisis.
+Would Recommend: Yes
+
+Patient ID: P005
+Patient Name: Lisa Anderson
+Visit Date: 2024-01-19
+Provider: Dr. Davis
+Service Type: Consultation
+Rating: 2/5
+Feedback: Doctor seemed rushed and did not listen to my concerns carefully.
+Would Recommend: No
+
+Patient ID: P006
+Patient Name: David Kim
+Visit Date: 2024-01-20
+Provider: Dr. Wilson
+Service Type: Vaccination
+Rating: 5/5
+Feedback: Painless injection and nurse was very reassuring. Great experience overall.
+Would Recommend: Yes
+
+Patient ID: P007
+Patient Name: Jennifer Martinez
+Visit Date: 2024-01-21
+Provider: Dr. Miller
+Service Type: ECG
+Rating: 4/5
+Feedback: Procedure was efficient but explanation of results could have been clearer.
+Would Recommend: Yes
+
+Patient ID: P008
+Patient Name: Robert Johnson
+Visit Date: 2024-01-22
+Provider: Dr. Garcia
+Service Type: Follow-up
+Rating: 5/5
+Feedback: Doctor remembered my case well and showed genuine concern for my progress.
+Would Recommend: Yes
+
+Patient ID: P009
+Patient Name: Maria Gonzalez
+Visit Date: 2024-01-23
+Provider: Dr. Martinez
+Service Type: Blood Pressure Check
+Rating: 3/5
+Feedback: Quick check but felt rushed. Would prefer more time to discuss readings.
+Would Recommend: Maybe
+
+Patient ID: P010
+Patient Name: Thomas Brown
+Visit Date: 2024-01-24
+Provider: Dr. Anderson
+Service Type: Wound Care
+Rating: 4/5
+Feedback: Professional wound treatment but appointment was delayed by 30 minutes.
+Would Recommend: Yes 

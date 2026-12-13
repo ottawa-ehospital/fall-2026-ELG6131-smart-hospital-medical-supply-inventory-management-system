@@ -1,0 +1,1536 @@
+[
+  {
+    "evidence_id": "E001",
+    "pdf_page": 1,
+    "operations": [
+      "visual check: recover summary/intro from original PDF"
+    ],
+    "before_sha256": "e3d25af2fde300a717886079df0e5d77e050b1712d534cece5b212c975f5a868",
+    "after_sha256": "96d7f89f6c57ecbfdb8d6ff5b4a4042d92713555abee0bf46539edd95aace535"
+  },
+  {
+    "evidence_id": "E001",
+    "pdf_page": 5,
+    "operations": [
+      "2 prior held block(s) excluded"
+    ],
+    "before_sha256": "8e9a7da0d7494e7d73c9a7b1632936a0cfaf281557c8bf32f0082c3cc095ddc5",
+    "after_sha256": "bf34edf172195947d373a617d8f678eaf78ff23d0053b2060cd348fc29030f40"
+  },
+  {
+    "evidence_id": "E001",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "5c6b63fc6de893e744e29001276f099f3d93ae674aba7b7c533bf0587f907091",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E001",
+    "pdf_page": 9,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "239abc3a050752af899dedb2721f99f319add00d1180058dc4c4138cf3048ac1",
+    "after_sha256": "fc901ab49737b06f81e68c438bd53b025abb45dc838d68aeb610000a43f2d311"
+  },
+  {
+    "evidence_id": "E001",
+    "pdf_page": 12,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "9b736e5e541422b0d4fb93c721324b4082893351feca5130577841f35068c3b5",
+    "after_sha256": "807008f7d73931fa161a5e67fbd4b764c4e6389dda5b83c751d8fbda711563e4"
+  },
+  {
+    "evidence_id": "E001",
+    "pdf_page": 15,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "a279d635b0d63a73d5833b8766316b0778d9bfc03d7386baf500ad9e17bfe10b",
+    "after_sha256": "f1bce957c396b360269802286088d84228d052ea7424ab15ffe0de984b1eb47b"
+  },
+  {
+    "evidence_id": "E002",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "eed67ec6a6395a4fa8a8627826bdff2801efdda3a39341572788913a838db02a",
+    "after_sha256": "1b682d14db172d7c3a1af3f026fc7da577cd88ea170ef8d918510d6be00256be"
+  },
+  {
+    "evidence_id": "E002",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "7b994e74af75f99f4efe2bfcd92af04756999c3a7ad5c556cdb67929a2068533",
+    "after_sha256": "f6280c1ee61f4ceccd9adbf5a2acae0dbb3cfdc8805c023330a01cccfd522149"
+  },
+  {
+    "evidence_id": "E002",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "f85115bf5c309b5be773eba7ea5566e3d0aab33b8a3c9f2b7ab6976390af9ad4",
+    "after_sha256": "2336f85199a8ab3908488429d0f8ffb2c4496dee965e893ca63adfc4cf8f407e"
+  },
+  {
+    "evidence_id": "E002",
+    "pdf_page": 11,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "4592a5bbfd50e6f8814e8f268bd2c3bc23f3b0e098bffc0fae9d8b5df9b14eab",
+    "after_sha256": "91ea33d15192733840be82f05056b764a0d77babcb7eac0627fd9664ce05afb7"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 1,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "da9ed779014b020082ea493956ab3b3f9e1c9740484972bc137a46952f64a945",
+    "after_sha256": "dc6e5fbc19061bcea171d663fbdd95c50d337b58ee21b2774881ae141ec90522"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 3,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "17051aa5552f0e3f9adbda1bc8b43ff5a47c46279b5bedbf4a8db93dfc158b83",
+    "after_sha256": "72460d85c18bab77b58905260f0786915b3ecb42441cb2004a805ac78f9adbd0"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 4,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "8b6327ffc4647e45d34afb3fbb84b7ef92147275e8878949446b11a683e3a95f",
+    "after_sha256": "29c5c12c05291ff72bac92111bd91319dd3052c3843c57475af446e7895a6543"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "3f1210db264a4834c9b3f5aeea4ac4eb0dd38b7313ab4e16c577b76c989b369e",
+    "after_sha256": "2ef753ac199795a9bb7ecf5c55658784b2102fefc534f5d17587eda1a96ba968"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "40de99975938e118ff881a6bae5d6fc2c7c6a719c00a0ea0ddd77568181f35b2",
+    "after_sha256": "3c5180546b18273b8446b07e4f2003466cdfc0de0237f5f0d96904fe233ef58c"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "c003acf36a2764a911ed3ad8d66c2d44a344f37c1a8af2a9ee9f33650ab5e785",
+    "after_sha256": "6fe1558e67f7162e1343108bce57f0795a10c1a3ee443868deabd14a555677f3"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "58ca493f9b84a3d319a241c2e7e87a2a9767ace0fa0a6a0b7e02d1cd6ee8ed58",
+    "after_sha256": "c5afe1c6765ce7ed48ae368c48e01e4f870d579dbefc8528fab81b19f6c5b85b"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 9,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "90db3c58f355e5ce53a68250757690fe71b45369ce2f81fc8defd36402d4861a",
+    "after_sha256": "6963d2be9f532f9b047ce2de933c3d6c05120fcd0bc55e8cd434aba7329b23fe"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 10,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "8aa3618c5f04aad743c66cef4f326f524a4deb04013d0526cd259a1b28b4e5c5",
+    "after_sha256": "b50e0602eee2506666ab25208e063c0bce7606d05c0fc72951811b07e2370317"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 11,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "843caaf5aabd474ff1640240a094067ac49724f2034747c0b0ccb0950d4f6b5e",
+    "after_sha256": "559f32d9a4a672affc3e1017fc45c0cb49714276f37ab5eb25203278471c8952"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 12,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "3ef27303c62c737cfe99f428f8f4ad494fa814163d183311ec512b0977f3cdcb",
+    "after_sha256": "0dfbaa58ebeb1052625817ca90b81606bdc88595fe50d8d74da1461fb27a32cd"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 13,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "c1299cf56ef34d7ee5c8d340d4325143c053177e7d5418d7705b0c029315fe73",
+    "after_sha256": "5d9b1ee78345ad9482b2a99f51b7dcf32ea6a907086efa408a9b279c1fd685fc"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 14,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "ca75fa30ac2ee1b437dc41f3fb5839baed20c673448f86a7acb763432a485502",
+    "after_sha256": "acb290a444ed2c1437e0b70823535f41a58c71634a66ed51fef2fa362c2f0a88"
+  },
+  {
+    "evidence_id": "E004",
+    "pdf_page": 18,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "95eefc2388bb2aeb5f5889beacdbdbf1c8533bb083b20e30b6a6786c07f21b56",
+    "after_sha256": "b698d0d96f6ce0a561168151c1649b7b2c96ff4cc115cade057959af19077038"
+  },
+  {
+    "evidence_id": "E005",
+    "pdf_page": 1,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "bd11c483e9fa8330f92751105a002751156300de78ee1daa5691951727b69761",
+    "after_sha256": "f360fc5b9ee4a793fed105e72cc38355f5517bf902e02db23ff59ff583476d97"
+  },
+  {
+    "evidence_id": "E005",
+    "pdf_page": 3,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "a45b5a9a1b7289a4779dd5ea50a0321e5c5cf4c61332f507a983a497bb61df46",
+    "after_sha256": "f5830847d31d16dcafecaaa8835733c403d2c844baefe1a909de9a643708f0b0"
+  },
+  {
+    "evidence_id": "E005",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "38f11e7c4f9cb2706b1be48846d5309b7f3dfc098eb0aced662975a71f1e785c",
+    "after_sha256": "4ff47fd1890490101899288af32d7edb00f25ad71ffc85d96d4a309d800bea8a"
+  },
+  {
+    "evidence_id": "E005",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "8664551bcc5fd68c939f410c02ab3f883a74021ff765de6274cb6853210d5535",
+    "after_sha256": "02e9a4e1c9abb23672ac51a00570fd8231b4762d0fa2143dc350eabec141d9ae"
+  },
+  {
+    "evidence_id": "E005",
+    "pdf_page": 9,
+    "operations": [
+      "cut back matter",
+      "restore conclusion and limitations from original page before administrative section"
+    ],
+    "before_sha256": "dafd402c1c4e242334ef8e08e75c3a8a1addba00b17823cee95115cc81ac67dd",
+    "after_sha256": "7a2f9c89f82fc5908b9d64dc74fc0d9dc7230679176e9ac53b003d31bdf236ff"
+  },
+  {
+    "evidence_id": "E007",
+    "pdf_page": 35,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "64829b4505a001535500c22ceb56c5983b6e2411a82d6ea72b55aa04f014289a",
+    "after_sha256": "ce6cacf20e6e3a30584fe741eb9dc55c961d3e2f03b6f885f54208670ecb8e7e"
+  },
+  {
+    "evidence_id": "E007",
+    "pdf_page": 36,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "dcc2eeaba7ada3076cd690f4757a49fb5cdfb2faa6db4c5c204f5df7551d15f8",
+    "after_sha256": "1118fec08c2769eb021f6e3e4f477158f0220dac817c3f6bbb2fea0e5112650b"
+  },
+  {
+    "evidence_id": "E007",
+    "pdf_page": 37,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "c15dc3635e0bfead90260ac1d97ca1a018a2ff874019e9ae579b909a72a53deb",
+    "after_sha256": "fe0e4fb31b0edda4bfbcd2d3dbbe6d4c1e356dac2e7e2817d19166652cbc0e13"
+  },
+  {
+    "evidence_id": "E007",
+    "pdf_page": 40,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "071ec23c182c61acce8523ef029d91e441e4b513aa3db2655e316cf035891603",
+    "after_sha256": "04b3ff4fbbebb2fbdcf81854a12c0f62b1cfb3b3cf2cc689f7bdcf9ff1c80a1d"
+  },
+  {
+    "evidence_id": "E010",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "7f72d60e88d9ba77721d13a147f305570095eb8f28a95ad4c877ed42ee8fdf05",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E010",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "50c5d039ce7956ec7f1d3439828c1f492d6376dc37911aedbe432cf755f00cf3",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E010",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "9fc97758ae293e1cbd10f3d94f67cccee32de78b9dabecdd395f44644a7ead8e",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E010",
+    "pdf_page": 12,
+    "operations": [
+      "cut back matter",
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "8eaa13bd97eceae757af5d8bb39dae1554c8463bbf5169bee641cc578a5fc444",
+    "after_sha256": "81ea2b6e20880fd8ef456475c052801f861e542a083d5c55b87b229fd829eabc"
+  },
+  {
+    "evidence_id": "E012",
+    "pdf_page": 1,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "662fbb21df2c76e383871aa7d0148fa389814d1e1203986294a40e056092633e",
+    "after_sha256": "c22a5f4813bd7ddedb675190f8fe4d44bcc25bcaa5df2a9f74f9b299430f1812"
+  },
+  {
+    "evidence_id": "E012",
+    "pdf_page": 6,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "a400d515523d36180407697cea188d498194d7131450fd4a009fa7019238191e",
+    "after_sha256": "1b3b61b921582335773a7022d183097d34b83b7bc1e8254a13bd97b5e0e9684c"
+  },
+  {
+    "evidence_id": "E013",
+    "pdf_page": 3,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "320b1c60e81ea7c60f57e7b3be0dddeb2654e407609194ab2f87192c585fa4cb",
+    "after_sha256": "3963261060fe9d6c3fac15ab692dbe6ef54c42c4ab3847f9125c6feee3bc3e2e"
+  },
+  {
+    "evidence_id": "E013",
+    "pdf_page": 4,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "97f3103c89786d6be5034f4f5a222206608d83bf112f3004cd3ec6f8eea09168",
+    "after_sha256": "a2e2b2f18001a31ffbe969d892839ced6197a34c70352ca8bf9fb35537ebfa62"
+  },
+  {
+    "evidence_id": "E013",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "a06528f36f1d81f00c52565401f2dc4c383c358f3c67a69eeb01282d7df9fbeb",
+    "after_sha256": "79f87047290d96bf21b5a0cae906445d0e7df2988d8aa585c15c4b06a92dfea0"
+  },
+  {
+    "evidence_id": "E013",
+    "pdf_page": 7,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "cb4ab80154c0702ce3767816fbf5803c516b5b92a02d1cbfabf869b947789855",
+    "after_sha256": "6ebb48b764867099f562431cdcd6d95096d1cff56762e6484f6ffc9725712f54"
+  },
+  {
+    "evidence_id": "E014",
+    "pdf_page": 3,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "3545381cb185cb0ff20b4115bcc86a5d5a940f6f12dcb5a495edf348d829ffb3",
+    "after_sha256": "b3c9d042d58fe71e34a0fcd179961039907e5a285e89b1d7147b89738b81e213"
+  },
+  {
+    "evidence_id": "E014",
+    "pdf_page": 4,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "2793a70c1d630941ac38bbbf3921f095c7e6f270cd23903c50ee658ff1968b2a",
+    "after_sha256": "817a4684f22da8b15afe9328cc6c90f235c1ed330509f201da7804ad9d075b1f"
+  },
+  {
+    "evidence_id": "E014",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "bad0f58a35bdc683b7f17c4cf78c2a03fe3c2309449c8479863beabfa19cd967",
+    "after_sha256": "876ca24daed1aef7d3b4b07305533ca4ec1a3acc55748c6ff097e93602769bc5"
+  },
+  {
+    "evidence_id": "E014",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "7b4dfe381dfce462615a26440e40b191c1d588eb52b7a156253983476daf6fa1",
+    "after_sha256": "46ce89cffb2d7a6c5fae237a0c5b79bc1e0d3c8e22d2680b6aa3c3914f468175"
+  },
+  {
+    "evidence_id": "E014",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "bd5a6a5b05cfda88e3925e58a229f963186b8a46bb19a56f0812441ae71f4828",
+    "after_sha256": "64d4bfcdf5e4c263ba9bbe9d44b09dacde26e71f37372320521b73d2c2186603"
+  },
+  {
+    "evidence_id": "E014",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "aabf6a78ab3ce585941b97f2eb108956422c2a17d1d485b61455c4d632e4552e",
+    "after_sha256": "298cd50680c0074c79f34e195588961125bc6f18f89cd8aceab7d0eca771d390"
+  },
+  {
+    "evidence_id": "E014",
+    "pdf_page": 9,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "a66944c3b8680c773e0910d0012eceb0ea329714428d8bbf6f3e9ea6b04a94dd",
+    "after_sha256": "ea1802fc4a1f7dcc0b22c3ce75b5e27a1e7d77469e155a6b1fe89ce8323056cd"
+  },
+  {
+    "evidence_id": "E014",
+    "pdf_page": 10,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "d2a521e53c7ceab2368638ca262fd00a687182c55b796e05fa6e500b5474ad07",
+    "after_sha256": "85793846388eeabea70905e4be329b30f1cdb56a86619877fb8d6fd2b3cb6dfd"
+  },
+  {
+    "evidence_id": "E014",
+    "pdf_page": 12,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "64c58d6f84bf5d10a641eeffeb1982febf6a6341b334fe30c63ddd761ad4d071",
+    "after_sha256": "c1ee26fb2b17f843aa02eb7c1dab9a3d3eb0321cea8334c89cb778e7eebbe1df"
+  },
+  {
+    "evidence_id": "E017",
+    "pdf_page": 1,
+    "operations": [
+      "original PDF abstract restored in reading order"
+    ],
+    "before_sha256": "e6fb42ad3c2c5bce9ba404acad00a2f0d6f18b63a9f6ea56330ee93405d5dbca",
+    "after_sha256": "88263a802e476a5d3c5b21227114f13921ff9b085a7f4a5e6963d26c31f05433"
+  },
+  {
+    "evidence_id": "E017",
+    "pdf_page": 2,
+    "operations": [
+      "visual abstract population text restored from original figure"
+    ],
+    "before_sha256": "89226d6e082f442cb4387b0e156fb57e12dc8540388884b9eb8ecd6bd1ca3f6a",
+    "after_sha256": "5ad11a142125f5cee9f76ecb3668a0e3532ed87539fbe8b52db312acb632f1d4"
+  },
+  {
+    "evidence_id": "E017",
+    "pdf_page": 6,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "1a18fe6509e337602da6b4b972923968d941ba0f1a61e98c983321ff3a3ed7d8",
+    "after_sha256": "5d22cafa41fb4c7f15c44ecad0a60287e6e24fa45128ce35c58a2f249c82e484"
+  },
+  {
+    "evidence_id": "E017",
+    "pdf_page": 7,
+    "operations": [
+      "2 prior held block(s) excluded"
+    ],
+    "before_sha256": "c5530a39ed0d3e6ee2c86c896eefe200dc4735e2aef3db6bf5f998b323f9810a",
+    "after_sha256": "fac71ac14dff4c8b695322d63359662b4c9eb545e6b0c9226e4e4b6662c55c7d"
+  },
+  {
+    "evidence_id": "E017",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "0057dcf4d2d26714ff88e1f3f9f688476c014418cd0200c86d51928a9adaa5d0",
+    "after_sha256": "00ae11bb964daaac7b4a1aae2b894b2638aac00de99d6e2b51154e8869f2c097"
+  },
+  {
+    "evidence_id": "E017",
+    "pdf_page": 9,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "e29aec712b5e523e63b6f27e95ba99c64c8929723c5a8d89b9b97fd6366e42ed",
+    "after_sha256": "89ed10b22ddad9e14020c02f7df5be4c750069f43066ba703623327190ae1eb3"
+  },
+  {
+    "evidence_id": "E017",
+    "pdf_page": 10,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "f132ee1e5e9dbc70d2030dbc8eab5ad7408f3db912ad533e5e3c4ba5f5479053",
+    "after_sha256": "ce4795b3e6c4af46ce9795313ef07e67dda33a651be637e5161b53464d02b33d"
+  },
+  {
+    "evidence_id": "E017",
+    "pdf_page": 11,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "b7c4c2310bba7048230056d51907ae0942ff33167529b60e4ccfeb1efbf5289c",
+    "after_sha256": "daffc538b0f260d349ca1c9406078afb56c8dabeb09ad69966ad0d5c7e246d5a"
+  },
+  {
+    "evidence_id": "E017",
+    "pdf_page": 12,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "5771b70be37e3b1eae1f6dc6969f094bf701fd35c1b8be65135a33a0ed648ebe",
+    "after_sha256": "5a2c61830b59dad147a774714d652de891fed5335134f7b61a3b9d97d4c070ec"
+  },
+  {
+    "evidence_id": "E018",
+    "pdf_page": 4,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "f6fe712c39e0e0d8b751b12dd844bf41c51855f5331149b93bbc1838f4d3c459",
+    "after_sha256": "db721c79b3ba48bfaca30878059ee60b1f014a19b98bf043ba6c3c29949b63c2"
+  },
+  {
+    "evidence_id": "E018",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "73608cb20d0c97ac1e13977af0a681d0387c00559cb8366f705ef8a2c61a93a2",
+    "after_sha256": "3f402100ce786443b9e89d0deb92c203afcc5bde2cf549167c792cc1ba57d419"
+  },
+  {
+    "evidence_id": "E018",
+    "pdf_page": 8,
+    "operations": [
+      "2 table block(s) excluded"
+    ],
+    "before_sha256": "966517c9e0482e854ccd4bc685ea96be5d9e946821a14d4be2e8f60ed187e488",
+    "after_sha256": "6e0494e4ac0798f4ab54eb7d8726652678b3b4d84d083cde01f2b4164c5eeecf"
+  },
+  {
+    "evidence_id": "E018",
+    "pdf_page": 9,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "171ebc4770750e7ac560154415949891115c7d0ce3dc1846a0bfb20f9125de5d",
+    "after_sha256": "b52563f7c6ef5f5d1695e20c293e8db7b2a9495be7e0e3bcc77315c9ed4f2498"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 1,
+    "operations": [
+      "original abstract and introduction recovered; avoid duplicate or interleaved columns"
+    ],
+    "before_sha256": "3e27553c29c870d342bb8d71284fcc5c62ad780cf2da1336f0e42d49b4c15383",
+    "after_sha256": "3f4e9b4de682b20a49804eb66db33f2645efc12eabcf9c0fd7cfdb380e956f6b"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "91d732d49267bea601e3d282fcccfe357ffb92e68f609154ff0faa34db79058d",
+    "after_sha256": "df88fb0a8f90dd9e7cea4a74a6b3e2f5f0cb6cf7db31c8a7c8d17d4f3bf73c16"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "56550f2b0394635a9a0db4d5c24c973292f1579b202203ea3719a51eb787b891",
+    "after_sha256": "cbd80bdcb05f5d792199964736ff589482fcdc429e7741006b8467395e33f964"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "0946d76237ff1b496d5f8a1feb8139c0f493ab7d076d3e066afb29b23b62b361",
+    "after_sha256": "18d57bd2fda1515dae89efdc004a7db6d94c10468d7ac056f3c5df2e8fc7f02f"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 9,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "4f04aff2992678182e13735efe30eb38616bc43f90ed3699ce42d5c286da2889",
+    "after_sha256": "7c77fcbae505ecf7b339aace250ef40fec3495511ed8e6c6a9ddd6bed78d0837"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 10,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "c004e7c9195db4f31ed273c3a80bded85250aee9012d5b31012f81acce69f212",
+    "after_sha256": "8e10750935b9c011f7fc01ab17dbbe4d280cac6de5266f90027b6067ddfd5b6e"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 11,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "1e4e616e7e80ece60abe98cebfd5d58e0bcb89287344238c4d3bb71e6b8fba80",
+    "after_sha256": "b5164d72cfa8769f98c7b787708cc6539efdd93763d4f7ec99333ba5ab78f10d"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 12,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "140379f5479e59387588cec358cfa06040026ac7c4190b41281bfec2ac59d3a0",
+    "after_sha256": "f599440dc4b0e4d5ebbfed754c9e0cef4732abf4c73b2bf473a6af113b0d21ba"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 14,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "2cc514113c54310029c03571f15c1b776d398a50bb3649cdb8e1e3cfa340ffe1",
+    "after_sha256": "7b40b7df37c5934ea07280282392a13a5a264264f102dd1e7f5654b594f0a874"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 16,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "791cb2477f672397a387b2fbeb874b0ca0dcca1a46352f657f9407358d6e9c56",
+    "after_sha256": "fac17f11963cb938657e0fb6ef9ffea4d0fde9a1436040021a786e4081dd107c"
+  },
+  {
+    "evidence_id": "E019",
+    "pdf_page": 18,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "9731e75ac44bfcbfb166658a84ea8eac0c85208d25dc2b4b94db8d70b0a5b237",
+    "after_sha256": "a886a6705f630b3dd27b6dbfe1c4eb42d8453d6b453e2d0c9d31571eeb395f9c"
+  },
+  {
+    "evidence_id": "E020",
+    "pdf_page": 1,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "c94d208f37b78d0f5e540f65083ba639206155be5ef446e6c690bd8e92a5cf52",
+    "after_sha256": "403dca329121f123b3a28320f98498b3eb79a27ecd5caf234958e44d64379340"
+  },
+  {
+    "evidence_id": "E020",
+    "pdf_page": 5,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "1b6a32240d66f21b6586dc9322164569fbfe5457bd2da4579b8b34224005505c",
+    "after_sha256": "ad8a93c181432098abee1bd1acba174265f1ad1b00839b100c18a84ed6eeb568"
+  },
+  {
+    "evidence_id": "E020",
+    "pdf_page": 6,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "6d7fa86ae4b678e521fa77cc3da110323c2519809d8019524d152c93498fed27",
+    "after_sha256": "d07058a57d84274cb9c9fa5f3fe3e494eca7f541624ae4940ce875f4a402e22a"
+  },
+  {
+    "evidence_id": "E020",
+    "pdf_page": 7,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "03717e43fa0f8d52a4e21b2fd2648abeada4f7f3c8d08a43260771172888ae97",
+    "after_sha256": "34dd79f04cf58573c3cc53790ff0ffee8706849bf86cae73c7b21e5dac2fd79a"
+  },
+  {
+    "evidence_id": "E020",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "8ebbb505653a5bb3fc9d13c0e1dedf2e5a6ce6fd9914d0aef711045f4bb75e03",
+    "after_sha256": "ad6129f8a8aa1d2eb79dac00a9316036e99bd46cb0173c0c8f2573454c75faad"
+  },
+  {
+    "evidence_id": "E020",
+    "pdf_page": 14,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "8d743438e1299aca9661bd1ed16be62e885e5c3cb8ad25f7eb3b9fc531c05e5c",
+    "after_sha256": "96ff4c117ba66bd218d9d56103b756cc0542b632380596ca46716314cc8d9cf4"
+  },
+  {
+    "evidence_id": "E021",
+    "pdf_page": 3,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "26775963e879aa637776823b1038d9190e6c77bffd26312c34705d4d2822b899",
+    "after_sha256": "fadf5f46af1c6f3f9438601d1bb44184b14821f2e61ee1e800aaf7e412e521bb"
+  },
+  {
+    "evidence_id": "E021",
+    "pdf_page": 10,
+    "operations": [
+      "restore prose in reading order from original PDF"
+    ],
+    "before_sha256": "9e9fae80ac1102872c3a744bed1871ad922bccccf03a1a2f82309014f890b1fa",
+    "after_sha256": "080cb7550d4a3865e19baddd08a4bb9c9df4f72cfbc384b61f504055baf1bc23"
+  },
+  {
+    "evidence_id": "E021",
+    "pdf_page": 12,
+    "operations": [
+      "3 table block(s) excluded"
+    ],
+    "before_sha256": "c07d8dd6a70c73428fd356cb837121f5c0dff8c3eb710ac5d08ba78f0c95c5bf",
+    "after_sha256": "569c0395f6f1c2879f9b04fe962af3fd70e6eae0ee5f549f32e26b4b17579c00"
+  },
+  {
+    "evidence_id": "E021",
+    "pdf_page": 13,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "8a3a1c3cd2f484f6a1692c3272fbdc98a20bd3c5c4bc5cec23883ab384028822",
+    "after_sha256": "feedb533365c690f4b4e3e389e8425c29353975f5b4e93f960bf802fefd868b7"
+  },
+  {
+    "evidence_id": "E022",
+    "pdf_page": 1,
+    "operations": [
+      "original PDF abstract and introduction restored"
+    ],
+    "before_sha256": "cd4a2d55b62b29142be12fb3a4c62921e425ccf9c9cdb3613b3b6e2f738b44e2",
+    "after_sha256": "66c7d3b0ec9ea2468b8e33228fa15a90f7ef50280a3fd362b9bc8b3da3262aae"
+  },
+  {
+    "evidence_id": "E022",
+    "pdf_page": 4,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "c0f887ee7762b058409a10e41082138a6cf358786e9740f33bc6228477cc921d",
+    "after_sha256": "7bdd497ec63969c43b79536d3641519edf5842bce0dc5f93b1c986975c499b1b"
+  },
+  {
+    "evidence_id": "E022",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "f1bd926d919ee7fd0d6cc4183cd8ee251cab634120ea824685cbcd0525041990",
+    "after_sha256": "adc735a8f6851050d79545f884d15b605626aa3541c8b102be1a33b3f1720dc3"
+  },
+  {
+    "evidence_id": "E022",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded",
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "726fbc7373ecd25c14395ec0083b22ec0eeb3adae1fbedec2d8fd6df061553e0",
+    "after_sha256": "15cc96f9d98c982b69e833121c250e0639ae62938887abb9f668cb7c8659d993"
+  },
+  {
+    "evidence_id": "E022",
+    "pdf_page": 7,
+    "operations": [
+      "restore prose before forest plot; no plot data indexed"
+    ],
+    "before_sha256": "85f4d19a3242a9a852161b5d32520689909238a46798ab01fbde5db0369d6878",
+    "after_sha256": "9c98df2f6bbc020880a6d31f50bc531a2c5da756cc38a250465434e04a97cbb6"
+  },
+  {
+    "evidence_id": "E022",
+    "pdf_page": 8,
+    "operations": [
+      "2 table block(s) excluded"
+    ],
+    "before_sha256": "4b252cf1ff2f64bbec7d59360f541ff40904143861d92153799d8824993808f9",
+    "after_sha256": "91a9c91bc34c442f889a14d70bd6779294eca1a27cb1871c1b121243ca8fa173"
+  },
+  {
+    "evidence_id": "E022",
+    "pdf_page": 9,
+    "operations": [
+      "3 table block(s) excluded"
+    ],
+    "before_sha256": "ef0616384b3a730058a92fafac689c38e7de460e1b69049427983b7dc3f4fe0c",
+    "after_sha256": "df0d6a8d75bbe122075420cda29687800467113add784589c67a56c4be4d9448"
+  },
+  {
+    "evidence_id": "E022",
+    "pdf_page": 10,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "e7b57b5e09c8ebb6b8c985326b05f7e6ddfe8ce8a170ddb77e59d80497b02974",
+    "after_sha256": "062a2d8f5faf5bb859bec88ff8d5280bc1cbc2b3f97ce9c9b9e4584bde3e5171"
+  },
+  {
+    "evidence_id": "E022",
+    "pdf_page": 11,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "faa2666b2c840af11b6c37a740831e134b2d0d3574fa1fc2bfce99146f695dc8",
+    "after_sha256": "1cd1c83ea67e8ebdf71c2e27e00d1ae48aabe2e0e9ebbfff677632567e9b7e94"
+  },
+  {
+    "evidence_id": "E023",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "e4715d25a8d505c5033dc83de2e36724bf7a3e304f191e94623c224f3107abd3",
+    "after_sha256": "8db43489f1781200b7365503090c0f99c7b64935f727d721fedc8afd806c0e61"
+  },
+  {
+    "evidence_id": "E023",
+    "pdf_page": 12,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "e47bb02fbaa8d6b7f121f5275fd8ed24e985dce7519014739d4a719fdb7f99c7",
+    "after_sha256": "76ee961054547edc7773d914efdf7a3033a3f597564d942ba2845d707e2c1d76"
+  },
+  {
+    "evidence_id": "E023",
+    "pdf_page": 16,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "6ffa1d0bdd627489143ad1fed42fc46b01fb3e42d440a77487276b5f04288db1",
+    "after_sha256": "7d00352607e8b61f5d1bd548141f41c831e08c5c538f4da885759bb021e11649"
+  },
+  {
+    "evidence_id": "E024",
+    "pdf_page": 1,
+    "operations": [
+      "six visually confirmed minus signs restored"
+    ],
+    "before_sha256": "f26612ee430b2e2cf49aa91e7af5af9bd12afc1e192a94832655466b78645f2a",
+    "after_sha256": "2e6c84156689f5d3044d7e7d15097d7aca49002eb63a9649c274beeb06450b0d"
+  },
+  {
+    "evidence_id": "E024",
+    "pdf_page": 4,
+    "operations": [
+      "3 prior held block(s) excluded"
+    ],
+    "before_sha256": "415717bde06c65d97d98436af2360a8bb0189295e1f3b3ef8617a725f8677f89",
+    "after_sha256": "2ae9b0b16b49c9a5813bb27ea591a685b093e05d65f28c5e1168b2cb1dd7cc0d"
+  },
+  {
+    "evidence_id": "E024",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "29cae601c63fba81c86b7fd7c2585328df6a282c897bd76a1c9854c641965403",
+    "after_sha256": "4f6c3f3bc8d8626a507db1e0183d2b16b3528d9d7aebfe1bd7ebf304c3db72fb"
+  },
+  {
+    "evidence_id": "E024",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "b72f8081fb66c8996d71ecc3d4f0138cdcd85b63f433a47d17fc97e859bf0aab",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E024",
+    "pdf_page": 10,
+    "operations": [
+      "three visually confirmed minus signs restored"
+    ],
+    "before_sha256": "3dcaf65972b04e6bfc9bbb22a15c1212ca388add8d5407872b7693ffcc8a229d",
+    "after_sha256": "0bdb082c7db88716535b36eb98434f529ff5ed18d7cdfa9ef5f3c954b2ad7bf7"
+  },
+  {
+    "evidence_id": "E024",
+    "pdf_page": 11,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "d0a9e690f5c39845f5ad72daa3591bada380179216ff8304ffd7cea97c4f6472",
+    "after_sha256": "e7e1bd657ada4e92f428fb116943fc26e6474717699552fb962b7c2adcf35a3a"
+  },
+  {
+    "evidence_id": "E026",
+    "pdf_page": 1,
+    "operations": [
+      "restore source abstract previously misclassified as table"
+    ],
+    "before_sha256": "04eea378e107b87b12e8c2ec8667207da2518d29b83713bde6ac564a51e6a93e",
+    "after_sha256": "e41b983f83e865207846ba19bccbfbfe3259ef121ee42d12a857a8dbf60a5d39"
+  },
+  {
+    "evidence_id": "E026",
+    "pdf_page": 3,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "559c84d267ff5a71d8113dbe5cf40fc2391001b2da811f2f4b2996b7e7aa5fae",
+    "after_sha256": "38ed7fb424276e91de8f5ac7d2ea619d5b485359c156ff40acf950a4c58d43d7"
+  },
+  {
+    "evidence_id": "E026",
+    "pdf_page": 4,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "b8b25429782fb245c235b68decbb0260fc0760532786e81ae9a7db0b9a7f93b1",
+    "after_sha256": "56023daf79871c41e359f4ce10a3134cdb58a70040ff512c5e7217070cece10c"
+  },
+  {
+    "evidence_id": "E026",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "92a23917c113e5dd7867d62b5832ea10bc5b4bb2c42e8ca941879879af95d795",
+    "after_sha256": "edc7de990cd0d72b881219c5428d7f28fb7e4f0017df2cebde73ee788d5a06b9"
+  },
+  {
+    "evidence_id": "E026",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded",
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "06a10b6c49a33850660fd78aac34cd3c97a77c6977996282a01bf23f997630a1",
+    "after_sha256": "8bc67dac3e195b417fbb6b26c1089f4c6a9389c7c85ee421bf429af03fd18503"
+  },
+  {
+    "evidence_id": "E026",
+    "pdf_page": 10,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "d3e7973576ba9cdd55f339e9c04e4f42eca38df3713b19f0bade10fda725b269",
+    "after_sha256": "c9d2add08518774606c9986eadb2d745ed8f403eda32ea70d84c5ccfdc2c7dd9"
+  },
+  {
+    "evidence_id": "E026",
+    "pdf_page": 12,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "fbb955eafa5311d880636248dd2f4796964e2614333c37e87bdb028b61819ed9",
+    "after_sha256": "5ee068f22f09bfc1f4c6ace765fc9bd80023e24f50d69cdba084d65e170a480b"
+  },
+  {
+    "evidence_id": "E027",
+    "pdf_page": 1,
+    "operations": [
+      "restore source abstract previously misclassified as table"
+    ],
+    "before_sha256": "750dc7e86d740e57d1e3e8e8a7844613343fd64dbbc5adee1c111b349ece8e17",
+    "after_sha256": "e3ace6fa8b28b0c38c73bb23eb453143304093363730cf4e5fd09ad5e1ae07c1"
+  },
+  {
+    "evidence_id": "E027",
+    "pdf_page": 4,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "df2568f19ce7a5050ea7d5d4343391dec87f0d7c8745aee38cc1aa21790ccf0f",
+    "after_sha256": "b3b19f3f9af1ec7f1da60024bc6909a30a14ab934023413ec58fcba7a355c161"
+  },
+  {
+    "evidence_id": "E027",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "ac30db4cb843da4ab0c71f1e49636ee16c90f37777fb1717cc43cab0ef390474",
+    "after_sha256": "a6dccad62759e29eb5638dcd3ff6248a1ff2dd434cb178ddd9dc3584eaddbed9"
+  },
+  {
+    "evidence_id": "E027",
+    "pdf_page": 8,
+    "operations": [
+      "visually confirmed bullet glyphs; no numeric replacement"
+    ],
+    "before_sha256": "82b81d371ab466add3396113813b6af33b20ec9e3b79258a274500860b29c2eb",
+    "after_sha256": "bb1b07a939e31a6f2e8c4ebd0a1c6a386730c650f4a1fa25094f72e501bfa447"
+  },
+  {
+    "evidence_id": "E027",
+    "pdf_page": 9,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "01d094f2291a5998252ee73bc288bcb8142a9d621703068a9afd675451e9c73f",
+    "after_sha256": "f0d4d5ef748e33d9e0de483556801c299319a525edf3354576fac00c6a6bf47a"
+  },
+  {
+    "evidence_id": "E028",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "8b392148bb4349db248c419899b7b58dd78bf7128df23ff33506b828e9246cf5",
+    "after_sha256": "f28ef01a2056c6d6a78d377d3e0931d33e1bd6455786598482a5055136be5c52"
+  },
+  {
+    "evidence_id": "E028",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "24f6cee99331853be017c68353bac146f64d021dd28c7dfdf6bf6b0fede1037f",
+    "after_sha256": "44560dc027f904733c391bfc5047277d1d142c696281ff5e1624e4cea6179b65"
+  },
+  {
+    "evidence_id": "E028",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "6bf22d22899fffb9cef0793fe31f91e345fcce8d84cfd9c776d358fdc3e79f59",
+    "after_sha256": "3610f875b0bc3d6899c2f79a89835a909a5c1a15182bae32d4961326b59e5c1c"
+  },
+  {
+    "evidence_id": "E028",
+    "pdf_page": 9,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "8da1b277520e7d678ed6b66b9654e2419413a370bd04196f44126a3d36f1a614",
+    "after_sha256": "cfc6bfd7f0be9575e36ef9be6c90fc52875cfb82b1d50e8ab906f3745f8cd3a8"
+  },
+  {
+    "evidence_id": "E028",
+    "pdf_page": 12,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "5820e68d820904009d03998b682511ac76d1c48e13194dc24026d4aa03f00334",
+    "after_sha256": "1ee57cd46f039c9f311880020a52e7294480d3417252f8c14243a0e110c903bf"
+  },
+  {
+    "evidence_id": "E029",
+    "pdf_page": 1,
+    "operations": [
+      "visual check: summary re-extracted, nine minus signs restored"
+    ],
+    "before_sha256": "05496f07e2396e9f3d16a427ffdf072a23881d3f0e03caf47b2f8bad18b6466e",
+    "after_sha256": "02b7ca46015135ea5f32cf638a7665da144ebecb305342108ca1ac99225a9bb0"
+  },
+  {
+    "evidence_id": "E029",
+    "pdf_page": 7,
+    "operations": [
+      "visual check: three minus signs and equals restored"
+    ],
+    "before_sha256": "4ef11dac451ae8e9321f1bc3d83e5bd28f24de4bc5e454695972e2289ecde10e",
+    "after_sha256": "d85a3373a1dcfe25f051d8ce803cb50393f7e0481fbf74cc3881c479adc8ba3e"
+  },
+  {
+    "evidence_id": "E030",
+    "pdf_page": 3,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "e0a10929755ff062ce2b3ca3715b6237aa4940be27dd7f17237b98e6cd6cc15a",
+    "after_sha256": "17d185a15b4c9749d8037f52ae84d9735169d4948fd38c2d614c177cccb88a9d"
+  },
+  {
+    "evidence_id": "E030",
+    "pdf_page": 4,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "37bafa8e8e45c36053e64f636e024204f625f613dead26720c74e0ca3b89f8ad",
+    "after_sha256": "faecf26a9035347723ddc11d55af2a0c1b4d55f008f3f897c2e9a626e2c02470"
+  },
+  {
+    "evidence_id": "E030",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "03ad0e310bb5e3a6bb1deaf36c150edf231f1b48420ce25beea2ace3a73692a2",
+    "after_sha256": "e3e0339d1db7c1a0edd9446db8e200383fa828cb1c99bcf8c3ac88ec35708ca9"
+  },
+  {
+    "evidence_id": "E030",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "8be92515021f05027fcb6dc9e65e8f4c2c5ced429e65dd5e67b4fcadfca22f81",
+    "after_sha256": "faecf26a9035347723ddc11d55af2a0c1b4d55f008f3f897c2e9a626e2c02470"
+  },
+  {
+    "evidence_id": "E030",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "5cc90b200020b46c3ad2b8c5de36da81f25a5505132087f343f170c8dbc93048",
+    "after_sha256": "e3e0339d1db7c1a0edd9446db8e200383fa828cb1c99bcf8c3ac88ec35708ca9"
+  },
+  {
+    "evidence_id": "E030",
+    "pdf_page": 14,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "5a2b3b45b7f2e37139405ddedf0c6c83be29c3db1e528189fac498af647a18fb",
+    "after_sha256": "46196861b19d5ffab5490ab230fdac882582c031eebce2730b0c4cda2697599a"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "9a6fabae5078cebecafa866f0edc6010a7f10632327063fabe03b4cc605ee9f8",
+    "after_sha256": "cb57274148b26d3ce7b1b366fd9af7f415931d0703d572eacecf8f2ef81419a8"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "6ca42a2e0bc02f52de4ecdd48deedb01f0435835df9312749543c9e4fcd208a5",
+    "after_sha256": "1cca847f0338fafa5436b9e42c433f0578af2cf8bf145f0d54bfaa83b14ef059"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 9,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "c99983a295d5370df68ddd4e8ad998eb3f47615511f467fb708e2847a252cdb7",
+    "after_sha256": "4446c2d5eac6b6ffa9df89aa8540311b671686a2fbf8369c6a54cb78f2ac95cf"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 10,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "658006c5d07042f9c068cce8828203ebf665b9d8486dc80903920d168891d563",
+    "after_sha256": "1cca847f0338fafa5436b9e42c433f0578af2cf8bf145f0d54bfaa83b14ef059"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 11,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "566846a8d29697f9bf6398754d36e1b3bef0a9f1a8581ba641ab56bb631de903",
+    "after_sha256": "4446c2d5eac6b6ffa9df89aa8540311b671686a2fbf8369c6a54cb78f2ac95cf"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 12,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "c52474ee6dfddfbc96b24d0fa6a4e71794b2a04cbb8f4a54a8b253027a590585",
+    "after_sha256": "1cca847f0338fafa5436b9e42c433f0578af2cf8bf145f0d54bfaa83b14ef059"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 13,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "1bccf08cb21939204e9b0b044dd61cdb93e6d2d9243226f7145c7a1ca6c7b3a6",
+    "after_sha256": "4446c2d5eac6b6ffa9df89aa8540311b671686a2fbf8369c6a54cb78f2ac95cf"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 14,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "34c147c212a4c31a70c5b43f74180e4947512667c8021d9a582e0dd7f99e0fd5",
+    "after_sha256": "1cca847f0338fafa5436b9e42c433f0578af2cf8bf145f0d54bfaa83b14ef059"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 15,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "49f17019698a636f5240e4cde41011df54c1d41cc2a47cd07853eb80c548ae74",
+    "after_sha256": "4446c2d5eac6b6ffa9df89aa8540311b671686a2fbf8369c6a54cb78f2ac95cf"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 20,
+    "operations": [
+      "2 table block(s) excluded"
+    ],
+    "before_sha256": "9c9f48ec717a555f642f12e68e0ca506bf44f02e4c562db770cc98ce35a84494",
+    "after_sha256": "a719c53958391d295c49501604bc2ac2ecda6246ca8925c979f57a75169a6329"
+  },
+  {
+    "evidence_id": "E031",
+    "pdf_page": 21,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "048bfaf4d53d5f8edb3ce89d82e8ef8aa2709eb5c6636b055bd9f01fae3f90eb",
+    "after_sha256": "54b6bc6a9f8bad4544a0bdc646e70a4985778b64d96bc45601ac45ccaaa65536"
+  },
+  {
+    "evidence_id": "E032",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "a9af5b9b274f988ac8249207178a48f1c8130267e2738a5f121597f5a72348e4",
+    "after_sha256": "faa35f6953eef54584eadc61ef4eddc7238c6ad4df60ecca669dc9dd06348283"
+  },
+  {
+    "evidence_id": "E032",
+    "pdf_page": 6,
+    "operations": [
+      "2 table block(s) excluded"
+    ],
+    "before_sha256": "13fa2b14136e2738bbdf198fb638be5ee6d17da12bab13633a10a6d515957708",
+    "after_sha256": "3ed27fb477b296644ee31e60c030b633a4f51a041aa10df1b29132d9cbf064ba"
+  },
+  {
+    "evidence_id": "E032",
+    "pdf_page": 7,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "645d3131e7e60c6f6f31bad5ebda7a712614efab9fcfb7206838155709c606f7",
+    "after_sha256": "b9da1927f01e3273ab611afbc23cb42794a1c23530c1f577f30e5f92a3613fb7"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "f071c241dd7e840e4448aa0e10fade1b84c27be996511c72290d6b6c745e5081",
+    "after_sha256": "424e44eaad0eb868985c5f6eea412e38304db04b4e845b9ab6264f1c52fe799d"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 7,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "c8b00603ee3321a74acdc19c4dfe63e4d666fae9005441665dd32127fed0fe4b",
+    "after_sha256": "63b087c96c20a88a9f33886f343cfbe12634cada208162384a8a0f8374fff45e"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 8,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "e7ff9b34d1337c37520a417fe0ad0c2a54fe580d38e67311511b47de9a4dc6c3",
+    "after_sha256": "63b087c96c20a88a9f33886f343cfbe12634cada208162384a8a0f8374fff45e"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 9,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "f8b93d7293cadff75e1311fdfc1488fa3d67929fe6215b2f68a3c4a0e71c8c84",
+    "after_sha256": "21923f1dc8496f952359ad7a1d390ddb58170d90148b2463c5aa90412b38aee1"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 10,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "d7ad747d518d04ed46e385941a89546443d7f43d865c71b00834e07608147d92",
+    "after_sha256": "366dfd8444dbe05e4f2d6f5253d17bbe8d6f6269eb4e317e8cc985dc9df0b9fd"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 11,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "12b0086817eade57771007805c78a003a03e775d323d621a3221eb6225f4a13a",
+    "after_sha256": "41d74d1061e7e1ceba7467e9d09b3875c61b8ec885a8ba33cdda4cbecdbf448c"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 12,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "938c5d20dc343b8df2fd43fee65adb06a38958f4a29eb3e8a88bca3f058ffd47",
+    "after_sha256": "3063084152c2eac02683f5bdb638165a2880882174ec41f9b253f1e7cc751ef6"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 13,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "4a5c9e43ac3a7d01ba539a335438c35cf68f98fd6ee30cdecda901d27302d807",
+    "after_sha256": "3063084152c2eac02683f5bdb638165a2880882174ec41f9b253f1e7cc751ef6"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 14,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "e45c47d019da3a4fb4b5ed188816f6b908c2862d6ae605f12c87719b57d95de0",
+    "after_sha256": "c3873e6cb3dc06d0e0e61eafbe7ed028f829046ee5fb3be3ec707e1bdddc3d04"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 15,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "fab6e8307bd2201c4af64d880477b3aef710ee712b46745d9688982321278ec6",
+    "after_sha256": "6b76ba0f94f8b1c578a00640cc7b68872866155fca47bb1c6c56992a4e6481be"
+  },
+  {
+    "evidence_id": "E033",
+    "pdf_page": 19,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "56f09e21a0eaa5bf3b193e3d4e86552aeb972b15fb2559b2106ea8070391c5a0",
+    "after_sha256": "8c609e088033671b280c0738eb088bdaab37110a7953e1dbda2d66145f4d3d2c"
+  },
+  {
+    "evidence_id": "E035",
+    "pdf_page": 3,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "1925bbb2ea4fddeee513917ec8b515aeb6352702b04f19af19c70e842b9337ac",
+    "after_sha256": "dbd43e2098abf0b9a3a618530cf92cdb03caf30a47c439706522a19187790603"
+  },
+  {
+    "evidence_id": "E035",
+    "pdf_page": 4,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "f2e906edc6e46c37e4fff2e3641b7325c0eb5cc197b5ef704e5b2c595ec15568",
+    "after_sha256": "539f5a3a53371fffe85a3565aff733a060bb2fb44d7d262d80947a8fe7e4e202"
+  },
+  {
+    "evidence_id": "E035",
+    "pdf_page": 5,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "53adbb0538b1f495ef848dbb84e8ab34c1853e88ac8d8bfac883019b3ec47f42",
+    "after_sha256": "8f1324fb65f7ce9f530d487aeb094f812f09f672a51c9baab1ca1d00b9209a56"
+  },
+  {
+    "evidence_id": "E035",
+    "pdf_page": 6,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "0539d29c3a4985bcf079b5c655bdf1cc1c7ebcb5b37d0b22462883e567e8f397",
+    "after_sha256": "3e7ecc0b4645feb4cdab10c999c4d54d506b59eeb9bdb57757231317a88f08eb"
+  },
+  {
+    "evidence_id": "E035",
+    "pdf_page": 7,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "cb6e5a77b0f10f190a85843ca1d37c050bf64c9fbd5ce1b242270327e7161f14",
+    "after_sha256": "779425bbebdd14b22112849ef9aa15c89c3aae1a6842df022cf6d39947944a44"
+  },
+  {
+    "evidence_id": "E035",
+    "pdf_page": 8,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "4600e003a299182c3432372ac74f21621cdd8cc3776edda7b40fa7dc6776a5b7",
+    "after_sha256": "14772503c7612cf85c01b7b36e94e7b56fcc7c581f0e31e7b09927e8809f9584"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 1,
+    "operations": [
+      "1 prior held block(s) excluded"
+    ],
+    "before_sha256": "19208c865e3b0151b15deab4b101d87a133ffd9bce2a79b75c7ae2860480d166",
+    "after_sha256": "da3cfb85a5da131d770a03a999bb717c0da8c83cff84b5dd98d4ab9b72e7e9af"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 4,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "b7d59f1b6aa06aada9372aa35f28c68ee729ededc15b54657c739bed8a1a12bb",
+    "after_sha256": "1bc609efdafc3484404d5b40894f5cf66952c915f5f41cfdcb98809ecf725861"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 5,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "2e548cddfcdf011be4f0b6ab5934a547b536adf6e36649aa58ea57bf40fc4830",
+    "after_sha256": "3f462c9a8470760db4139c0b6fc4a76517832cabd3e5aa440599bb84b8d3ac60"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 6,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "169a8606ccfdd76db2d016176742d4984fa4e0feaba87157ee88813ff9c3b17c",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 10,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "1b381cae286ea0af80f89d69c32a4ef887f00db97827a88ba9e25666740f38e7",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 11,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "1c2941aa5270e3f261058efbaf5c8e45b7c867ca11ce92153c16a68fd0134ab7",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 12,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "4b72a7cb31dc8c19d1414c3c3040f8ad0de99daf10b0e03bc30012f627f9ab67",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 19,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "6449227fd25e15510e838074fa0727310450d824885a8d315a9008a17d9f96e0",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 20,
+    "operations": [
+      "1 table block(s) excluded"
+    ],
+    "before_sha256": "7b4e870fb8094bd8782dcab4a36864693acf064782a7654feafdabcd78d8eb42",
+    "after_sha256": "056ca9173727a7c221bc06e90b962d1d920a527a22607804e2ef9e57185698d0"
+  },
+  {
+    "evidence_id": "E037",
+    "pdf_page": 24,
+    "operations": [
+      "cut back matter"
+    ],
+    "before_sha256": "758864929b3285cf6a52512edc1e4ec48349063e3eb153ea94cf7a6d2d30aaac",
+    "after_sha256": "58029dd613f0387090294c0e7cc9cd8be6e3bac862bf20513a5d559fa621f5cb"
+  }
+]
