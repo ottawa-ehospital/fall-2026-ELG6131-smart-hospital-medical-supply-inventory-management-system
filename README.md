@@ -1,4 +1,4 @@
-# fall-2026-ELG6131-smart-hospital-medical-supply-inventory-management-system
+# fall-2026-ELG6131-voice-powered-mental-health-chatbot-with-curated-medical-evidence
  Yupu Zhao
  Ziqi Li
 Zhujun Li
