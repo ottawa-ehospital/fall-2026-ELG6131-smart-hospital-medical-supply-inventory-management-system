@@ -1,0 +1,1 @@
+Local validation PASS: 39 text checksums, 39 source IDs, 39 original questions, 12 historical mapping hashes; Python compile PASS. Offline mock API workflow PASS: 27 uploads, 12 reuses, 39 indexed, six smoke calls, handoff archive valid; rerun produced no duplicates. Actual API not executed in authoring environment.

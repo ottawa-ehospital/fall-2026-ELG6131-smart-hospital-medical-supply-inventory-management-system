@@ -1,0 +1,77 @@
+{
+  "input_sha256_lf": {
+    "E001.md": "4eab33f93266583594c357725fb9978f8127d4da125322d37fcb75b754293b75",
+    "E002.md": "29d965d16c7e0959df67568f23586832bae985f6d9956e17347ab2c69a63ea74",
+    "E003.md": "15a8e85f0cd42217b23345f4e59e2f14595e5199528e67d85cdaa526879aee83",
+    "E004.md": "4f5a09b933688a58832df7471a9247ce4c4db8f99fc1e2680a386935e8c267fd",
+    "E005.md": "32d5489bda355844c6737a65fe89133f8ed05bf9c65599759c273e02862673b9",
+    "E006.md": "9d2b26a9d2d450d82900d1d36b5c6c04be283b6c32908d85487fa2f0d3b5cffc",
+    "E007.md": "855c6051ae6014a7ce67317da45a9eb703e95574716357d5ecf241c61d784883",
+    "E008.md": "1af9036fbbfa0933026a0fca88cf55f71ebd3ce3b4388f80feea56f67769ec34",
+    "E009.md": "8b8c00178edd51311b040110debf9b27a7dddb0fa54d594f46077f3c37cfc447",
+    "E010.md": "e16ad67b41b7035c15dc51a0d04d98c8e529f7c9571a9eb57e24698414bff741",
+    "E011.md": "3bb6763aa5236c39cf1f4d7c180945c95909d02c073d3158b6dc7881c2200c7c",
+    "E012.md": "96987ad4f3506f1e9fe12636e242fb40d0a9873ccf0680731db0f6f7445542e2",
+    "E013.md": "6ad56683f49b7fef0eabe4099e759cb3463b871c3467fd6d909cbd352fd4af51",
+    "E014.md": "f24c855893b5faa79f0a4750769a4aaf2d0cc335ededa08ec56b3f5cfdc2eff1",
+    "E015.md": "eadcbfea3ee28ffc0d2ab96f9f6b37ec106faf7b22eb56236cd68008cb0cb935",
+    "E016.md": "300bacb09d50db58ccbc1650dd6e4823d7163a7032b2783f1c831e1da303374e",
+    "E017.md": "02db7395d0bffcacfe9002259ebc5f580e4cdf1e760c3c220185d75017bd3080",
+    "E018.md": "626d09a6df875177ef6e50637f2a3f6f6f027e20aa015ce3b4a9b1dabddcbbde",
+    "E019.md": "9b872177ddbc595ab0803f6337da151a79c1e28e88cb1987d14543c59f836aa5",
+    "E020.md": "c4f342e6749c49f15d0792c76a30d577599105f2af185aae45e9b456b52a4f26",
+    "E021.md": "ceb7c1cbe3afee258e57a1bffbfdfeb74a7ba8fff27d19bbf6a591b02d7a3d9e",
+    "E022.md": "8e0dd285c5423d86a5289af75f2982e7cb69c36d00d81e92d27444c645bf2b18",
+    "E023.md": "e1fcf366ab6569dfe3d9791e68ecac43a0d3299cab331df99c3cabda4a1f2d25",
+    "E024.md": "4b246aaee13583cd8335aa5da961f660e5740b4d44ca59c9fb15563f9face61b",
+    "E025.md": "9ac91cf4531aff0f9bd9e4ca179e45e8ae6fb3a75a90ba32476805c01067ce4f",
+    "E026.md": "4e59e903cd4508e5c25f1d14345a9fa3eca1f470a0b95a4f30fc3eb14315942f",
+    "E027.md": "2abb33fd2fe8e6cd94f4519772c2ba209f68db68a4f3c12cf392ca4cd24dc7b1",
+    "E028.md": "31b4732f17d895ec4ab7acd70c8f9d3f262c80b14fac3ef1aa775b8b5f22aceb",
+    "E029.md": "75b0e0920c4248dd084b525c41955c747026dd18c86799f6c47ee4f54f444559",
+    "E030.md": "f7c1e0203405cad5caad1e323fca47be29cc39d43dd7e060c97d9b20cac8346a",
+    "E031.md": "22efcdc288c14989143ee38e32b0aa0e096331ab5edab7b8e81fad231d5f45f1",
+    "E032.md": "e746ce9873215bad621d07e8b5c05779e2bd2e6872f842b80d5ef6759174e393",
+    "E033.md": "2411e1d934500ea32e6a0a09d7f4a1086614ee8c13ec5667ab9685dd8477bc75",
+    "E034.md": "7e2742112be13b6550052d0c9c43eacfa9c7648f9820a0fea971b5cedb617709",
+    "E035.md": "f286d261171187e0466e654e89985ce1d2eaf27bdef6646b2f92c12c228f6046",
+    "E036.md": "522651c71e1a54e85e3a4b13ea02b83c8e4db708d5fcbdadc084c831122c66f9",
+    "E037.md": "f45627d9190422758f164f7ab7ddb942af552b470a3ec58557f9c6f59e88a0d8",
+    "E038.md": "4d2af004de1574563d7b29c3602654b1b9c1be325257bb3712a22cf0e7ae7e56",
+    "E039.md": "405a32198576fa1569caf663637d89946d2b30ca9b23bc854bf8810a0ccb4eed"
+  },
+  "repairs": [
+    {
+      "evidence_id": "E022",
+      "pdf_page": 3,
+      "old": "mean � standard error",
+      "new": "mean ± standard error",
+      "count": 1,
+      "basis": "Visually verified against original PDF page; source hash in source_page_metadata.json."
+    },
+    {
+      "evidence_id": "E022",
+      "pdf_page": 3,
+      "old": "mean � SD",
+      "new": "mean ± SD",
+      "count": 1,
+      "basis": "Visually verified against original PDF page; source hash in source_page_metadata.json."
+    },
+    {
+      "evidence_id": "E022",
+      "pdf_page": 5,
+      "old": "mean � standard deviation (SD)",
+      "new": "mean ± standard deviation (SD)",
+      "count": 1,
+      "basis": "Visually verified against original PDF page; source hash in source_page_metadata.json."
+    },
+    {
+      "evidence_id": "E034",
+      "pdf_page": 7,
+      "old": "�",
+      "new": "−",
+      "count": 22,
+      "basis": "Visually verified against original PDF page; source hash in source_page_metadata.json."
+    }
+  ]
+}

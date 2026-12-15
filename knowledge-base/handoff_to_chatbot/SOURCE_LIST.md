@@ -1,0 +1,41 @@
+# DTI6302 Final v2 — evidence sources
+
+- E001 | 2025 | Nitrous oxide for the treatment of depression: a systematic review and meta-analysis. | https://pubmed.ncbi.nlm.nih.gov/41326290/
+- E002 | 2025 | Rethinking Treatment-Resistant Depression: A Systematic Review of Novel Therapeutic Strategies and Precision Medicine Approaches. | https://pubmed.ncbi.nlm.nih.gov/41437758/
+- E003 | 2022 | Augmentation strategies for treatment resistant major depression: A systematic review and network meta-analysis | https://doi.org/10.1016/j.jad.2021.12.134
+- E004 | 2020 | Predicting treatment effects in unipolar depression: A meta-review | https://doi.org/10.1016/j.pharmthera.2020.107557
+- E005 | 2025 | Pre-operative predictors of response to deep brain stimulation in depression: A systematic review and meta-analysis | https://doi.org/10.1016/j.jad.2025.119387
+- E006 | 2021 | Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis | https://doi.org/10.1001/jamapsychiatry.2020.4364
+- E007 | 2020 | Behavioural activation therapy for depression in adults | https://doi.org/10.1002/14651858.CD013305.pub2
+- E008 | 2018 | Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis. | https://doi.org/10.1016/S0140-6736(17)32802-7
+- E009 | 2019 | Optimal dose of selective serotonin reuptake inhibitors, venlafaxine, and mirtazapine in major depression: a systematic review and dose-response meta-analysis. | https://doi.org/10.1016/S2215-0366(19)30217-2
+- E010 | 2023 | Escitalopram versus other antidepressive agents for major depressive disorder: a systematic review and meta-analysis. | https://pubmed.ncbi.nlm.nih.gov/38001423/
+- E011 | 2024 | The risks of adverse events with venlafaxine for adults with major depressive disorder: a systematic review of randomised clinical trials with meta-analysis and Trial Sequential Analysis. | https://doi.org/10.1017/S2045796024000520
+- E012 | 2025 | Efficacy and dose–response relationships of antidepressants in the acute treatment of major depressive disorders: a systematic review and network meta-analysis | https://doi.org/10.1097/CM9.0000000000003138
+- E013 | 2016 | Antidepressants for treatment of depression in primary care: a systematic review and meta-analysis | https://doi.org/10.1071/HC16008
+- E014 | 2022 | Combining Antidepressants vs Antidepressant Monotherapy for Treatment of Patients With Acute Depression: A Systematic Review and Meta-analysis | https://doi.org/10.1001/jamapsychiatry.2021.4313
+- E015 | 2024 | Analysis of the Effect of Different Physical Exercise Protocols on Depression in Adults: Systematic Review and Meta-analysis of Randomized Controlled Trials. | https://doi.org/10.1177/19417381231210286
+- E016 | 2022 | Comparative effectiveness of exercise, antidepressants and their combination in treating non-severe depression: a systematic review and network meta-analysis of randomised controlled trials. | https://doi.org/10.1136/bjsports-2022-105964
+- E017 | 2024 | Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. | https://pubmed.ncbi.nlm.nih.gov/38355154/
+- E018 | 2023 | Exercise as medicine for depressive symptoms? A systematic review and meta-analysis with meta-regression. | https://pubmed.ncbi.nlm.nih.gov/36731907/
+- E019 | 2017 | Exercise for patients with major depression: a systematic review with meta-analysis and trial sequential analysis. | https://pubmed.ncbi.nlm.nih.gov/28928174/
+- E020 | 2023 | Physical exercise and major depressive disorder in adults: systematic review and meta-analysis. | https://pubmed.ncbi.nlm.nih.gov/37580497/
+- E021 | 2025 | The Effects of Aerobic and Resistance Exercise on Depression and Anxiety: Systematic Review With Meta-Analysis. | https://pubmed.ncbi.nlm.nih.gov/40432290/
+- E022 | 2025 | Efficacy and safety of each class of sleep medication for major depressive disorder with insomnia symptoms: A systematic review and meta-analysis of  double-blind randomized controlled trials. | https://pubmed.ncbi.nlm.nih.gov/40110890/
+- E023 | 2023 | Light therapy for sleep disturbance comorbid depression in relation to neural circuits and interactive hormones-A systematic review. | https://pubmed.ncbi.nlm.nih.gov/37768984/
+- E024 | 2024 | The effect of single-component sleep restriction therapy on depressive symptoms: A systematic review and meta-analysis. | https://pubmed.ncbi.nlm.nih.gov/38419123/
+- E025 | 2024 | Cognitive behavioral therapy for insomnia to treat major depressive disorder with comorbid insomnia: A systematic review and meta-analysis | https://doi.org/10.1016/j.jad.2024.09.017
+- E026 | 2026 | Management of insomnia symptoms in depressed patients treated with agomelatine, mirtazapine and trazodone: A systematic review and meta-analysis | https://doi.org/10.1016/j.jad.2026.121378
+- E027 | 2022 | Sleep deprivation as a treatment for major depressive episodes: A systematic review and meta-analysis | https://doi.org/10.1016/j.smrv.2022.101647
+- E028 | 2024 | Exploring the Role of Mobile Apps for Insomnia in Depression: Systematic Review | https://doi.org/10.2196/51110
+- E029 | 2021 | The effects of exercise on sleep in unipolar depression: A systematic review and network meta-analysis | https://doi.org/10.1016/j.smrv.2021.101452
+- E030 | 2021 | Discontinuation of antidepressants after remission with antidepressant medication in major depressive disorder: a systematic review and meta-analysis. | https://pubmed.ncbi.nlm.nih.gov/32704061/
+- E031 | 2025 | Incidence of Major Depressive Disorder Relapse and Effectiveness of Pharmacologic and Psychological Interventions in Primary Care: A Systematic Review and  Meta-Analysis: Incidence de la rechute du trouble dépressif majeur et efficacité  des interventions pharmacologiques et psychologiques en soins primaires : revue  systématique et méta-analyse. | https://pubmed.ncbi.nlm.nih.gov/40095469/
+- E032 | 2025 | Continuation electroconvulsive therapy combined with pharmacotherapy for depression relapse prevention: A systematic review and meta-analysis. | https://pubmed.ncbi.nlm.nih.gov/40874256/
+- E033 | 2024 | Internet- and mobile-based aftercare and relapse prevention interventions for anxiety and depressive disorders: a systematic review. | https://pubmed.ncbi.nlm.nih.gov/39726621/
+- E034 | 2025 | Psychological interventions for preventing relapse in individuals with partial remission of depression: a systematic review and individual participant data meta-analysis. | https://doi.org/10.1017/S0033291725000157
+- E035 | 2023 | Psychological interventions for the prevention of depression relapse: systematic review and network meta-analysis. | https://pubmed.ncbi.nlm.nih.gov/37770471/
+- E036 | 2018 | The effect of CBT and its modifications for relapse prevention in major depressive disorder: a systematic review and meta-analysis. | https://doi.org/10.1186/s12888-018-1610-5
+- E037 | 2018 | Risk factors for relapse and recurrence of depression in adults and how they operate: A four-phase systematic review and meta-synthesis | https://doi.org/10.1016/j.cpr.2018.07.005
+- E038 | 2024 | Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults: Réseau canadien pour les traitements de l'humeur et de l'anxiété (CANMAT) 2023 : Mise à jour des lignes directrices cliniques pour la prise en charge du trouble dépressif majeur chez les adultes | https://doi.org/10.1177/07067437241245384
+- E039 | 2022 | VA/DoD Clinical Practice Guideline for the Management of Major Depressive Disorder | https://www.healthquality.va.gov/guidelines/MH/mdd/

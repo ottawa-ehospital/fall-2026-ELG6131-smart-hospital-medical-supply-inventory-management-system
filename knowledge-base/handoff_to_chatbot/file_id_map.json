@@ -1,0 +1,365 @@
+[
+  {
+    "evidence_id": "E001",
+    "file_id": "file-Y64W1svq27RHQ9t8ZxvdV5",
+    "remote_filename": "E001__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "c0e86619919e1687d1e315f45f1db5d0ef386b3885e706e726e0cd9f1433a581",
+    "title": "Nitrous oxide for the treatment of depression: a systematic review and meta-analysis.",
+    "year": 2025,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41326290/"
+  },
+  {
+    "evidence_id": "E002",
+    "file_id": "file-7Z4pZXk6sfQyAcvsikjeek",
+    "remote_filename": "E002__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "46fa2fb39c1efdb301f98b2eb46baca6a3de7c922227c9bc8c7d4bc41b4d6e7f",
+    "title": "Rethinking Treatment-Resistant Depression: A Systematic Review of Novel Therapeutic Strategies and Precision Medicine Approaches.",
+    "year": 2025,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41437758/"
+  },
+  {
+    "evidence_id": "E003",
+    "file_id": "file-YAsKo6WzWsry5oqnCJ9i9d",
+    "remote_filename": "E003__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "d3506e27248a3c5dcac9074a40b54dbc1b0a3e8d3093a8bf1ec8a86624162384",
+    "origin": "reused_midterm_v1",
+    "title": "Augmentation strategies for treatment resistant major depression: A systematic review and network meta-analysis",
+    "year": 2022,
+    "source_url": "https://doi.org/10.1016/j.jad.2021.12.134"
+  },
+  {
+    "evidence_id": "E004",
+    "file_id": "file-KXh2DkCsntdM8DAQXzuyPB",
+    "remote_filename": "E004__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "c6457375d91853f2d41b4eccbae170e92737adb13ae669cd360d2be3e154bf4a",
+    "title": "Predicting treatment effects in unipolar depression: A meta-review",
+    "year": 2020,
+    "source_url": "https://doi.org/10.1016/j.pharmthera.2020.107557"
+  },
+  {
+    "evidence_id": "E005",
+    "file_id": "file-SfdUEGvmT1DMbRVuiXAPbZ",
+    "remote_filename": "E005__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "3c843edc206cfdd9568096b92a100357e90fe5fb95fc9baf449197835f32a391",
+    "title": "Pre-operative predictors of response to deep brain stimulation in depression: A systematic review and meta-analysis",
+    "year": 2025,
+    "source_url": "https://doi.org/10.1016/j.jad.2025.119387"
+  },
+  {
+    "evidence_id": "E006",
+    "file_id": "file-BtpCtNMsTnKhxhTwkKcH6o",
+    "remote_filename": "E006__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "4c87758eab9edd9653c6e834465ead59eb84c4ab9ad777c26a06bceaa79f5989",
+    "origin": "reused_midterm_v1",
+    "title": "Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis",
+    "year": 2021,
+    "source_url": "https://doi.org/10.1001/jamapsychiatry.2020.4364"
+  },
+  {
+    "evidence_id": "E007",
+    "file_id": "file-V4we9Pww5ySA1Np7hFVLcp",
+    "remote_filename": "E007__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "11c9314c712d23eaff9a9ea984d59ef0fa95a9cf0ce9d8bf5de233e9dce74bfc",
+    "title": "Behavioural activation therapy for depression in adults",
+    "year": 2020,
+    "source_url": "https://doi.org/10.1002/14651858.CD013305.pub2"
+  },
+  {
+    "evidence_id": "E008",
+    "file_id": "file-HAoxP8BECyiJh2tvuLyLq4",
+    "remote_filename": "E008__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "64cc24e9dd6ed28afddd457d94274e4e48df27e3f78511a380d4d33894bd7d17",
+    "origin": "reused_midterm_v1",
+    "title": "Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis.",
+    "year": 2018,
+    "source_url": "https://doi.org/10.1016/S0140-6736(17)32802-7"
+  },
+  {
+    "evidence_id": "E009",
+    "file_id": "file-6KJjVBmsNw5RLN6xhcoTZ5",
+    "remote_filename": "E009__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "a43b33494093ce2f4f91f24b883a6d6af53d127c25e54fc038fcf8b2074e8d20",
+    "origin": "reused_midterm_v1",
+    "title": "Optimal dose of selective serotonin reuptake inhibitors, venlafaxine, and mirtazapine in major depression: a systematic review and dose-response meta-analysis.",
+    "year": 2019,
+    "source_url": "https://doi.org/10.1016/S2215-0366(19)30217-2"
+  },
+  {
+    "evidence_id": "E010",
+    "file_id": "file-7WQMLyrSLsReFiw3kmsKLX",
+    "remote_filename": "E010__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "546ce051df4c509997ac6f98ec0acb3a244019f79b348206316ef8c1a03a4088",
+    "title": "Escitalopram versus other antidepressive agents for major depressive disorder: a systematic review and meta-analysis.",
+    "year": 2023,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38001423/"
+  },
+  {
+    "evidence_id": "E011",
+    "file_id": "file-YaRcgJJDzTTXMrkYzy89G3",
+    "remote_filename": "E011__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "385ed4e80d73744c8776992f6d797feba125c62ea7bbc7964edcc982b12a0b03",
+    "origin": "reused_midterm_v1",
+    "title": "The risks of adverse events with venlafaxine for adults with major depressive disorder: a systematic review of randomised clinical trials with meta-analysis and Trial Sequential Analysis.",
+    "year": 2024,
+    "source_url": "https://doi.org/10.1017/S2045796024000520"
+  },
+  {
+    "evidence_id": "E012",
+    "file_id": "file-4Z7eVfV1cXPLHY96eUCsMP",
+    "remote_filename": "E012__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "72281a9ddc6826c98b33e40e1f6e402f2927a984f9e899c832024e18c84cb47d",
+    "title": "Efficacy and dose–response relationships of antidepressants in the acute treatment of major depressive disorders: a systematic review and network meta-analysis",
+    "year": 2025,
+    "source_url": "https://doi.org/10.1097/CM9.0000000000003138"
+  },
+  {
+    "evidence_id": "E013",
+    "file_id": "file-9FnzkjJHnTjJrMs3bHQtKM",
+    "remote_filename": "E013__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "bed06bc4f2df6a81a27b59086888514ee5f6517fe2a167c25de79103f55f3936",
+    "title": "Antidepressants for treatment of depression in primary care: a systematic review and meta-analysis",
+    "year": 2016,
+    "source_url": "https://doi.org/10.1071/HC16008"
+  },
+  {
+    "evidence_id": "E014",
+    "file_id": "file-SodNhD2Pu3oYvDxAtovuDU",
+    "remote_filename": "E014__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "90fba378cb05c9cb8f3be1e4943a3d06895fae32b024b44544bad455a97861bc",
+    "title": "Combining Antidepressants vs Antidepressant Monotherapy for Treatment of Patients With Acute Depression: A Systematic Review and Meta-analysis",
+    "year": 2022,
+    "source_url": "https://doi.org/10.1001/jamapsychiatry.2021.4313"
+  },
+  {
+    "evidence_id": "E015",
+    "file_id": "file-NSHdRZWAGcgqpwEDMHupsz",
+    "remote_filename": "E015__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "53f0f3ba0560a02cb2d0de3e7e1916751f8a4193ec88d6871d320416f8b31cf2",
+    "origin": "reused_midterm_v1",
+    "title": "Analysis of the Effect of Different Physical Exercise Protocols on Depression in Adults: Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+    "year": 2024,
+    "source_url": "https://doi.org/10.1177/19417381231210286"
+  },
+  {
+    "evidence_id": "E016",
+    "file_id": "file-XH7jvHF5fMWWqsnEBvLxyV",
+    "remote_filename": "E016__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "24e5c8a652dd8baeee3591685a070c2d2339fad4f46eaf69797fc395f6c481df",
+    "origin": "reused_midterm_v1",
+    "title": "Comparative effectiveness of exercise, antidepressants and their combination in treating non-severe depression: a systematic review and network meta-analysis of randomised controlled trials.",
+    "year": 2022,
+    "source_url": "https://doi.org/10.1136/bjsports-2022-105964"
+  },
+  {
+    "evidence_id": "E017",
+    "file_id": "file-82GNr1m3iY6BkgNVL7yA97",
+    "remote_filename": "E017__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "b4ae7b0b0a58ae80342645e4b8d45b8075bfeb9f4e5ad991b65f5dfeb8c0d484",
+    "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials.",
+    "year": 2024,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38355154/"
+  },
+  {
+    "evidence_id": "E018",
+    "file_id": "file-XpDFJhNhQLjT4R2jUrcnkD",
+    "remote_filename": "E018__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "29a245a1da82a8c3d279fbc15f0606899dae433d6195ec07034ed2cd6e78a0c9",
+    "title": "Exercise as medicine for depressive symptoms? A systematic review and meta-analysis with meta-regression.",
+    "year": 2023,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36731907/"
+  },
+  {
+    "evidence_id": "E019",
+    "file_id": "file-7EjMESCZgzZiMgw5Uzzv98",
+    "remote_filename": "E019__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "7c7ed3ec26750ec9f68a7ced22c20abd41f759a226cbe52541618309dde6c177",
+    "title": "Exercise for patients with major depression: a systematic review with meta-analysis and trial sequential analysis.",
+    "year": 2017,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28928174/"
+  },
+  {
+    "evidence_id": "E020",
+    "file_id": "file-TQJWXDJp1zL8TYNSBSQiVf",
+    "remote_filename": "E020__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "32c4924be876690a552fe94218387ee67ceb1720da4435d9f5eca7181e6fecdc",
+    "title": "Physical exercise and major depressive disorder in adults: systematic review and meta-analysis.",
+    "year": 2023,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37580497/"
+  },
+  {
+    "evidence_id": "E021",
+    "file_id": "file-KNT64etUPSZSrD3WdBLFH2",
+    "remote_filename": "E021__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "44433535b1c8dea60f47c382c9b86c45d6d43767d0362e48e55f004b7a3d62cd",
+    "title": "The Effects of Aerobic and Resistance Exercise on Depression and Anxiety: Systematic Review With Meta-Analysis.",
+    "year": 2025,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40432290/"
+  },
+  {
+    "evidence_id": "E022",
+    "file_id": "file-N9junQNC3j9nKfSmhqg6tC",
+    "remote_filename": "E022__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "8b1175507f708f5ec385dcfdbc8fc5946cc516bb58f1699625e0fd1b27a9d88f",
+    "title": "Efficacy and safety of each class of sleep medication for major depressive disorder with insomnia symptoms: A systematic review and meta-analysis of  double-blind randomized controlled trials.",
+    "year": 2025,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40110890/"
+  },
+  {
+    "evidence_id": "E023",
+    "file_id": "file-TawVmMmYj7WkkEMM7mrRXM",
+    "remote_filename": "E023__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "2399f6b25c3e777cccfff9fc50c7d196fe1c188a3454c59dae4aa02ec82e7d45",
+    "title": "Light therapy for sleep disturbance comorbid depression in relation to neural circuits and interactive hormones-A systematic review.",
+    "year": 2023,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37768984/"
+  },
+  {
+    "evidence_id": "E024",
+    "file_id": "file-8sqRo3eXRuY4b6Pz7mWo8p",
+    "remote_filename": "E024__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "9ae91ce441a25e0c93c44c8ddbe06685bfe0225a6223378f0f4c8e240b332ce3",
+    "title": "The effect of single-component sleep restriction therapy on depressive symptoms: A systematic review and meta-analysis.",
+    "year": 2024,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38419123/"
+  },
+  {
+    "evidence_id": "E025",
+    "file_id": "file-Rf6fhyFypDGGFvrD7PzM8t",
+    "remote_filename": "E025__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "06c1a32993d6acb0343bf1a9d5a094fef5bc25b9846078db915d2f02346cd93d",
+    "origin": "reused_midterm_v1",
+    "title": "Cognitive behavioral therapy for insomnia to treat major depressive disorder with comorbid insomnia: A systematic review and meta-analysis",
+    "year": 2024,
+    "source_url": "https://doi.org/10.1016/j.jad.2024.09.017"
+  },
+  {
+    "evidence_id": "E026",
+    "file_id": "file-4R9xaC5DcgSwDvdsxDhLYj",
+    "remote_filename": "E026__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "efa8693689c6767c7bca3add2d31a9a1954b0b77dfd081890f1fd2ce5ece7331",
+    "title": "Management of insomnia symptoms in depressed patients treated with agomelatine, mirtazapine and trazodone: A systematic review and meta-analysis",
+    "year": 2026,
+    "source_url": "https://doi.org/10.1016/j.jad.2026.121378"
+  },
+  {
+    "evidence_id": "E027",
+    "file_id": "file-Stq5CdYovfho4aKNwYVMzc",
+    "remote_filename": "E027__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "82bdd7ba712e08d7435f6c4061398635bd80447325b1570ec176e8341cf9aa84",
+    "title": "Sleep deprivation as a treatment for major depressive episodes: A systematic review and meta-analysis",
+    "year": 2022,
+    "source_url": "https://doi.org/10.1016/j.smrv.2022.101647"
+  },
+  {
+    "evidence_id": "E028",
+    "file_id": "file-MaNCxevGCbvB7N32VSzZty",
+    "remote_filename": "E028__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "5fa9ff8f9ad1f96a260d52da09dfe008db5e952301b1411f9d51e3bad4153c2f",
+    "title": "Exploring the Role of Mobile Apps for Insomnia in Depression: Systematic Review",
+    "year": 2024,
+    "source_url": "https://doi.org/10.2196/51110"
+  },
+  {
+    "evidence_id": "E029",
+    "file_id": "file-Jv2WY6FgRxTn9HDUgpq2Bg",
+    "remote_filename": "E029__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "615edc487af0a122d0275d8446297c4af68efacb56eb5199449087df04d8d940",
+    "title": "The effects of exercise on sleep in unipolar depression: A systematic review and network meta-analysis",
+    "year": 2021,
+    "source_url": "https://doi.org/10.1016/j.smrv.2021.101452"
+  },
+  {
+    "evidence_id": "E030",
+    "file_id": "file-XsRKU4tDziKfRt4J8L9i35",
+    "remote_filename": "E030__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "9a8525cf1221b7a991c3b29cc0224717ed5e3c73b0d4dfc92fc03901c2fa36c5",
+    "title": "Discontinuation of antidepressants after remission with antidepressant medication in major depressive disorder: a systematic review and meta-analysis.",
+    "year": 2021,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32704061/"
+  },
+  {
+    "evidence_id": "E031",
+    "file_id": "file-PzkukJ5qmZHVWqu5HWmJNh",
+    "remote_filename": "E031__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "a3fa3d510df9549c74efd96ab5a067ad4044167617da36aca1baa21205c376fb",
+    "title": "Incidence of Major Depressive Disorder Relapse and Effectiveness of Pharmacologic and Psychological Interventions in Primary Care: A Systematic Review and  Meta-Analysis: Incidence de la rechute du trouble dépressif majeur et efficacité  des interventions pharmacologiques et psychologiques en soins primaires : revue  systématique et méta-analyse.",
+    "year": 2025,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40095469/"
+  },
+  {
+    "evidence_id": "E032",
+    "file_id": "file-2D6QUrKXEfRrj1L7Xe2J9S",
+    "remote_filename": "E032__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "386406da0fa22930ac81c552dc52a4281929ceb5c6cdcfba7cb9843864e3f24a",
+    "title": "Continuation electroconvulsive therapy combined with pharmacotherapy for depression relapse prevention: A systematic review and meta-analysis.",
+    "year": 2025,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/40874256/"
+  },
+  {
+    "evidence_id": "E033",
+    "file_id": "file-EN9KeFr6rTokaDT8tH764e",
+    "remote_filename": "E033__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "9379f2b5d5cb317dae8bd9d99a763db569f346f98cd8211f7ea2f3f23db52b8f",
+    "title": "Internet- and mobile-based aftercare and relapse prevention interventions for anxiety and depressive disorders: a systematic review.",
+    "year": 2024,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39726621/"
+  },
+  {
+    "evidence_id": "E034",
+    "file_id": "file-ArjPD8trG2ZuEFgfwHC2Ek",
+    "remote_filename": "E034__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "95b9a5c88f49ae48104c615cea804a3f6a337b2054c5f4ec6279161d72444afc",
+    "origin": "reused_midterm_v1",
+    "title": "Psychological interventions for preventing relapse in individuals with partial remission of depression: a systematic review and individual participant data meta-analysis.",
+    "year": 2025,
+    "source_url": "https://doi.org/10.1017/S0033291725000157"
+  },
+  {
+    "evidence_id": "E035",
+    "file_id": "file-RJQ2R2vXhn7kagky6cX2VY",
+    "remote_filename": "E035__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "3ce1d26ef38ee1dee160af9a90f002fbb88376d361ca89519771e8ea9b1022ed",
+    "title": "Psychological interventions for the prevention of depression relapse: systematic review and network meta-analysis.",
+    "year": 2023,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37770471/"
+  },
+  {
+    "evidence_id": "E036",
+    "file_id": "file-Gm6767kJXJijAN93ayuNe2",
+    "remote_filename": "E036__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "bcca2c7a406ff466c1f2695ba5ab5f1cd6ae35d169f31921f1425c9381ed9b8e",
+    "origin": "reused_midterm_v1",
+    "title": "The effect of CBT and its modifications for relapse prevention in major depressive disorder: a systematic review and meta-analysis.",
+    "year": 2018,
+    "source_url": "https://doi.org/10.1186/s12888-018-1610-5"
+  },
+  {
+    "evidence_id": "E037",
+    "file_id": "file-8tVYBWbSbARGyaGmqg3bnR",
+    "remote_filename": "E037__ab79186595a9430b80997078c530b4cf.txt",
+    "sha256": "bdbe70d76f8cf532cee8b59ce49013513dbd642737614bbe5e7983649da57991",
+    "title": "Risk factors for relapse and recurrence of depression in adults and how they operate: A four-phase systematic review and meta-synthesis",
+    "year": 2018,
+    "source_url": "https://doi.org/10.1016/j.cpr.2018.07.005"
+  },
+  {
+    "evidence_id": "E038",
+    "file_id": "file-WfBrDLXugdYsjn15bTNVNA",
+    "remote_filename": "E038__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "cc68bd759b9fc6b5f07736b33bcf49f9397ef81e6d6fc0ea0a9b4b85438aa95d",
+    "origin": "reused_midterm_v1",
+    "title": "Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults: Réseau canadien pour les traitements de l'humeur et de l'anxiété (CANMAT) 2023 : Mise à jour des lignes directrices cliniques pour la prise en charge du trouble dépressif majeur chez les adultes",
+    "year": 2024,
+    "source_url": "https://doi.org/10.1177/07067437241245384"
+  },
+  {
+    "evidence_id": "E039",
+    "file_id": "file-LnPo2g3V21rwzasqygrxEF",
+    "remote_filename": "E039__83c310defcd14472b8540cd53b9eab43.txt",
+    "sha256": "a16c220f7e6f7abd015bf0f2abca9f0435e378c9d697b6eddb189525cfe952bf",
+    "origin": "reused_midterm_v1",
+    "title": "VA/DoD Clinical Practice Guideline for the Management of Major Depressive Disorder",
+    "year": 2022,
+    "source_url": "https://www.healthquality.va.gov/guidelines/MH/mdd/"
+  }
+]

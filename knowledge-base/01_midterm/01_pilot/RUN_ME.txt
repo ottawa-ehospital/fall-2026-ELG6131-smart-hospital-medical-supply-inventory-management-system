@@ -1,0 +1,61 @@
+﻿DTI6302 Member 2 — Small-sample document processing package v1.0
+
+Current stage: Extraction-method validation within Stage 2 (document extraction and cleaning).
+The Stage 1 text chatbot is working; voice was skipped. This package neither creates an index nor calls OpenAI.
+
+Objective
+Extract nine specified pages from three documents in one run, and compare plain-text and Markdown extraction.
+E001: pages 1, 7 and 11 (article text, wide table and adverse-event table).
+E038: pages 3, 4 and 7 (CANMAT guideline: text, headings and tables).
+E039: pages 17, 18 and 24 (VA/DoD guideline: text, flowchart and recommendation table).
+Page numbers refer to the actual PDF page sequence starting at 1, not printed journal page numbers.
+This is not full processing of all 39 documents. The aim is to identify a suitable method before reproducing extraction errors across the collection.
+
+Step 1: Extract the archive
+Extract pilot_extract.py and RUN_ME.txt directly into:
+E:\Courses\DTI6302e Health_m Health_Telemedicine\project\Member2_MVP
+Confirm the structure is Member2_MVP\pilot_extract.py, without an extra nested folder of the same name.
+Keep the earlier pilot\E001_raw.txt; it will not be overwritten.
+Do not place this package in Final Evidence Collection.
+
+Step 2: Run
+Open Anaconda Prompt and enter these three lines, pressing Enter after each:
+
+conda activate dti6302
+cd /d "E:\Courses\DTI6302e Health_m Health_Telemedicine\project\Member2_MVP"
+python pilot_extract.py
+
+Use the installed PyMuPDF 2.0. No reinstallation or API key is needed.
+Progress is displayed from [1/9] to [9/9]; runtime depends on computer performance.
+The chatbot frontend and backend do not need to run. Existing windows may remain open or be stopped normally.
+
+Step 3: Return the results
+On completion, the following message appears: Extracted 9/9 pages. Human review remains PENDING.
+The full path to the result archive follows SEND THIS ZIP:.
+Locate pilot_results_<timestamp>.zip under Member2_MVP\pilot and keep it for review.
+Share only the ZIP, rather than individual files or screenshots of every page.
+If fewer than nine pages are extracted, send the result ZIP if available; otherwise send a screenshot of the error.
+Do not reinstall the entire environment to troubleshoot an error.
+
+Outputs
+Member2_MVP\pilot\run_<timestamp>\ contains:
+- Plain text, candidate Markdown and an original PNG image of each sample page.
+- CHECK_REPORT.txt: explanation of the results.
+- page_checks.csv: page-level execution status and review flags.
+- manifest.json: source ID, filename, SHA-256, page numbers and run settings.
+The same files are automatically packaged as pilot_results_<timestamp>.zip.
+Each rerun creates a new timestamped directory and ZIP without overwriting earlier trial results.
+
+Interpreting the results
+9/9 indicates export completion only; document quality, medical findings and table accuracy still require review.
+Next, compare the page images with extracted text, focusing on reading order, table rows and columns, numbers, headers and footers.
+Flowcharts are exported as text and original page images only. Their arrows and branching logic still require human verification.
+The package does not use a language model to rewrite extracted text or fill in missing content.
+Original PDFs are read-only. Metadata tables, ground truth and other files are outside the input scope.
+The full batch script will be prepared after cleaning rules are established. Sampling and exception handling will still be required after the batch run.
+
+Reuse on another computer
+After installing a compatible PyMuPDF version in your own Conda environment, specify the actual source path:
+python pilot_extract.py --source "full path to Final Evidence Collection"
+Use --output "pilot output directory" to specify the parent directory for new results.
+Software packages and Python environments do not need to be copied into Member2_MVP.

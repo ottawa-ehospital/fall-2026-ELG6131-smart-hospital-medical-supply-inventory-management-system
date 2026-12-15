@@ -1,0 +1,37 @@
+﻿DTI6302 Batch Package v1.0 — Test record
+Test date: 2026-10-29 (Toronto)
+
+Test location: a separate Linux test environment; this is not equivalent to testing on Member 2's Windows computer.
+Environment: Linux / Python 3.12.14 / PyMuPDF 2.0.
+Member 2 environment at the time: Windows / Python 3.13.18 / PyMuPDF 2.0; the full local run was pending verification.
+RUN_BATCH.cmd was checked for invocation paths, quoting and CRLF formatting, but could not be double-clicked in Linux.
+
+Full batch test results
+- Read E001–E039 from the supplied group materials; all 39 documents were exported.
+- All 1,007 pages produced raw, layout and candidate text and page-level metadata.
+- Original PDF SHA-256 values were unchanged before and after execution: 39/39.
+- Page-level Evidence IDs, source filenames, page numbers and actual PDF page counts matched, with no duplicate or missing pages.
+- All seven known pilot issues were flagged; E039 page 18 also triggered a large-image flag.
+- The result ZIP contained 162 files, passed CRC checks and matched the output directory.
+- The package contained no original PDFs or .env files. No OpenAI requests were made.
+- All candidates remained PENDING and were not an approved knowledge base.
+
+Review flags
+779 pages had one or more flags, including sample-review markers, tables, numerical-set differences and population flags.
+779 is neither an error-page count nor the number of pages requiring manual inspection.
+Subsequent review should group and sample by document and issue type before deciding the repair scope.
+The test did not verify all 1,007 pages word for word; it does not establish full extraction accuracy.
+
+Failure and boundary tests
+- The package could locate the project root when nested several levels under Member2_MVP.
+- Missing input PDFs, output paths inside the original PDF directory and invalid Evidence IDs caused early termination with an error message.
+- After deliberately corrupting one test PDF, the script continued with the next valid PDF, packaged partial results and returned INCOMPLETE.
+- Cleaning tests retained negation, numbers, percentages and table content; removed headers and page numbers were recorded line by line.
+- Python syntax checks passed.
+
+Limitations
+This validates batch execution and integrity, not clinical findings.
+Complex tables, graphical evidence grades, flowcharts, section hierarchy and numerical associations still require review.
+Vector stores, chunking, file_search, answer accuracy and citation display were not tested.
+
+Historical SHA-256 of the script used in this test (before English translation): fb898a59ea9d78259b4e856e75984fd6e022a8d443a3a2e9671747f282d98174

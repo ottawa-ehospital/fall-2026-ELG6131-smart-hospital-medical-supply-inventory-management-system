@@ -1,0 +1,78 @@
+﻿DTI6302 Member 2 — Batch extraction and conservative cleaning v1.0
+
+Objective
+Read all 39 PDFs (E001–E039) in one run and produce candidate text, page-level provenance and a review queue.
+This remains Stage 2: document extraction and cleaning. Chunking, indexing and retrieval evaluation have not started.
+Successful extraction is not approval of the extracted content.
+
+Current instructions
+1. Extract the entire ZIP into:
+E:\Courses\DTI6302e Health_m Health_Telemedicine\project\Member2_MVP
+
+2. Open the extracted folder and double-click RUN_BATCH.cmd.
+   An extra nested folder of the same name is acceptable as long as it is inside Member2_MVP.
+   Do not run from the ZIP viewer; extract all files first.
+
+3. The window displays [1/39] through [39/39], and each document shows page current/total.
+   Page processing times may vary. Do not close the window before SEND THIS ZIP appears.
+   Each run creates a new output folder rather than resuming the preceding run.
+
+4. Keep the ZIP shown after SEND THIS ZIP for review.
+   If ERROR appears or the final status is INCOMPLETE, keep the result ZIP if available; otherwise take an error screenshot.
+   The window pauses at the end. After taking a screenshot, press any key to close it.
+
+Default input location (original PDFs are read-only)
+E:\Courses\DTI6302e Health_m Health_Telemedicine\project\Yupu Zhao_Part1_Midterm\Yupu Zhao_Part1_Midterm\Final Evidence Collection
+
+Default output locations
+Member2_MVP\batch\run_<timestamp>\
+Member2_MVP\batch\batch_results_<timestamp>.zip
+
+Output files
+CHECK_REPORT.txt: run summary and limitations.
+document_inventory.csv: filenames, hashes, page counts and run status for all 39 documents.
+page_checks.csv: page-level provenance, status, candidate headings and review flags.
+review_queue.csv: pages with review flags or sampling markers. These pages are not necessarily erroneous.
+The review queue will be grouped, sampled and handled in the next step; no page-by-page manual review is required in this run.
+manifest.json: complete run configuration, sources, environment, page checks and cleaning records.
+run_log.txt: progress log.
+documents\E001\raw.txt: plain-text extraction for comparison.
+documents\E001\layout.md: layout-based extraction before additional cleaning.
+documents\E001\candidate.md: conservatively cleaned candidate text; other document folders follow the same pattern.
+documents\E001\pages.jsonl: page-level source hashes, candidate headings, removed lines and review flags.
+
+What this version does
+- Processes 39 documents in a batch, retaining Evidence ID, source filename and one-based PDF page numbers.
+- Records PDF page labels where available; these may differ from printed page numbers.
+- Retains detected candidate section headings and records headings inherited from previous pages and their source pages.
+  Heading hierarchy and cross-page section attribution still require review; section provenance is not fully verified.
+- Removes only frequent, full-line-matched headers and footers at page edges, plus some standalone page numbers.
+  Removals are traceable. No speculative dehyphenation, rewriting of medical content or recalculation of numbers is performed.
+- Flags tables, large images, low text volume, numerical-set differences, replacement characters and possible flowcharts.
+- Flags population keywords such as children, adolescents and bipolar disorder for later applicability review, rather than deleting entire documents.
+- Marks the first, middle and last pages of each document for sampling; automatic flags cannot cover all errors.
+- Applies known pilot-issue flags only when PDF hashes match.
+
+What this version does not do
+- Automatically repair complex tables, reconstruct flowcharts, perform OCR or conduct clinical review.
+- Treat all documents as suitable for adults with depression.
+- Remove references or automatically mix questions, ground truth or patient data into the evidence collection.
+- Create a vector store, perform chunking, call OpenAI, use credentials or incur API charges.
+- Approve candidate.md for indexing; all candidates remain PENDING review.
+
+Environment
+Use the existing Anaconda dti6302 environment and PyMuPDF 2.0. No new dependencies are needed.
+RUN_BATCH.cmd uses %USERPROFILE%\anaconda3\condabin\conda.bat.
+If Anaconda is not found, send a screenshot rather than reinstalling it.
+
+Manual startup (only if double-clicking fails)
+Open Anaconda Prompt and run:
+conda activate dti6302
+Then enter cd /d followed by the quoted actual folder path containing batch_extract.py.
+Run:
+python -u batch_extract.py
+
+Retention and sharing
+The output ZIP contains extracted text and reports, not original PDFs, .env files or keys.
+Keep the result ZIP to recover its corresponding run folder. No files need to be deleted at this stage.
+No output is an approved knowledge base. Review the results before proceeding to the next stage.

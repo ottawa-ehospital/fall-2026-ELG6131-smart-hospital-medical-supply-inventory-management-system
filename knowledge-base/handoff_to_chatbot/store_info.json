@@ -1,0 +1,19 @@
+{
+  "vector_store_id": "vs_6b0b8beaecd481918bc768eeb4cf610b",
+  "corpus_version": "DTI6302-Final-v2",
+  "chunking_strategy": {
+    "type": "static",
+    "static": {
+      "max_chunk_size_tokens": 800,
+      "chunk_overlap_tokens": 160
+    }
+  },
+  "created_at": "2026-11-29T02:20:10.115826+00:00",
+  "checked_at": "2026-11-29T02:20:58.599351+00:00",
+  "status": "39_INDEXED_AND_6_SMOKE_QUERIES_PASSED",
+  "old_store_unchanged": "vs_6ae3722c32bc819193abca0fc6fa1a9b",
+  "reused_files": 12,
+  "new_files": 27,
+  "member3_access": "NOT_YET_VERIFIED",
+  "chatbot_end_to_end": "NOT_YET_VERIFIED"
+}
